@@ -1,0 +1,1029 @@
+{
+  "el-affix": {
+    "attributes": {
+      "offset": {
+        "title": "偏移距离",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "偏移距离",
+        "defaultValue": 0
+      },
+      "position": {
+        "title": "位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "top", "title": "顶部" },
+            { "name": "bottom", "title": "底部" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "固钉位置",
+        "defaultValue": "top"
+      },
+      "z-index": {
+        "title": "层级",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "固钉层级",
+        "defaultValue": 100
+      },
+      "target": {
+        "title": "目标容器",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "指定固钉监听的目标元素 (CSS 选择器)",
+        "defaultValue": ""
+      }
+    },
+    "events": [
+      {
+        "name": "change",
+        "title": "固定状态改变",
+        "description": "固钉状态改变时触发"
+      },
+      {
+        "name": "scroll",
+        "title": "滚动",
+        "description": "滚动时触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-backtop": {
+    "attributes": {
+      "visibility-height": {
+        "title": "可见高度",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "滚动高度达到此参数值才出现",
+        "defaultValue": 200
+      },
+      "right": {
+        "title": "右边距",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "控制其显示位置, 距离页面右边距",
+        "defaultValue": 40
+      },
+      "bottom": {
+        "title": "底边距",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "控制其显示位置, 距离页面底部距离",
+        "defaultValue": 40
+      },
+      "target": {
+        "title": "触发目标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "触发滚动的目标",
+        "defaultValue": ""
+      }
+    },
+    "events": [
+      {
+        "name": "click",
+        "title": "点击",
+        "description": "点击按钮时触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-breadcrumb": {
+    "attributes": {
+      "separator": {
+        "title": "分隔符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "分隔符",
+        "defaultValue": "/"
+      },
+      "separator-icon": {
+        "title": "图标分隔符",
+        "settingType": "EmIconSelector",
+        "attributes": {},
+        "description": "图标分隔符",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-breadcrumb-item": {
+    "attributes": {
+      "to": {
+        "title": "路由跳转",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "路由跳转对象，同 vue-router 的 to",
+        "defaultValue": ""
+      },
+      "replace": {
+        "title": "替换路由",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "在使用 to 进行路由跳转时，启用 replace 将不会向 history 添加新记录",
+        "defaultValue": false
+      }
+    },
+    "events": [
+      {
+        "name": "click",
+        "title": "点击",
+        "description": "点击时触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-page-header": {
+    "attributes": {
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "标题",
+        "defaultValue": "Back"
+      },
+      "content": {
+        "title": "内容",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "内容",
+        "defaultValue": ""
+      },
+      "icon": {
+        "title": "图标",
+        "settingType": "EmIconSelector",
+        "attributes": {},
+        "description": "左侧图标",
+        "defaultValue": "Back"
+      }
+    },
+    "events": [
+      {
+        "name": "back",
+        "title": "返回",
+        "description": "点击左侧返回图标触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "icon",
+        "title": "图标插槽",
+        "children": []
+      },
+      {
+        "name": "title",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "content",
+        "title": "内容插槽",
+        "children": []
+      },
+      {
+        "name": "extra",
+        "title": "操作区插槽",
+        "children": []
+      },
+      {
+        "name": "breadcrumb",
+        "title": "面包屑插槽",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-dropdown": {
+    "attributes": {
+      "trigger": {
+        "title": "触发方式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "hover", "title": "悬停" },
+            { "name": "click", "title": "点击" },
+            { "name": "contextmenu", "title": "右键" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "触发下拉的行为",
+        "defaultValue": "hover"
+      },
+      "placement": {
+        "title": "弹出位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "top", "title": "上" },
+            { "name": "top-start", "title": "上左" },
+            { "name": "top-end", "title": "上右" },
+            { "name": "bottom", "title": "下" },
+            { "name": "bottom-start", "title": "下左" },
+            { "name": "bottom-end", "title": "下右" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "菜单弹出位置",
+        "defaultValue": "bottom"
+      },
+      "split-button": {
+        "title": "分割按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "下拉触发元素呈现为按钮组",
+        "defaultValue": false
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "large", "title": "大" },
+            { "name": "default", "title": "默认" },
+            { "name": "small", "title": "小" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "菜单尺寸",
+        "defaultValue": "default"
+      },
+      "type": {
+        "title": "按钮类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "primary", "title": "主要" },
+            { "name": "success", "title": "成功" },
+            { "name": "warning", "title": "警告" },
+            { "name": "danger", "title": "危险" },
+            { "name": "info", "title": "信息" },
+            { "name": "default", "title": "默认" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "按钮类型 (仅在 split-button 为 true 时有效)",
+        "defaultValue": "primary"
+      },
+      "max-height": {
+        "title": "最大高度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "菜单最大高度",
+        "defaultValue": ""
+      },
+      "hide-on-click": {
+        "title": "点击隐藏",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否在点击菜单项后隐藏菜单",
+        "defaultValue": true
+      }
+    },
+    "events": [
+      {
+        "name": "click",
+        "title": "点击",
+        "description": "split-button 为 true 时，点击左侧按钮触发"
+      },
+      {
+        "name": "command",
+        "title": "指令",
+        "description": "点击菜单项触发"
+      },
+      {
+        "name": "visible-change",
+        "title": "显示状态变化",
+        "description": "下拉框出现/隐藏时触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "触发元素",
+        "children": []
+      },
+      {
+        "name": "dropdown",
+        "title": "下拉菜单",
+        "children": []
+      }
+    ]
+  },
+  "el-dropdown-menu": {
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "菜单项",
+        "children": []
+      }
+    ]
+  },
+  "el-dropdown-item": {
+    "attributes": {
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "divided": {
+        "title": "分割线",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "显示分割线",
+        "defaultValue": false
+      },
+      "command": {
+        "title": "指令",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "指令",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  },
+  "el-steps": {
+    "attributes": {
+      "active": {
+        "title": "当前步骤",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "设置当前激活步骤",
+        "defaultValue": 0
+      },
+      "direction": {
+        "title": "方向",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "vertical", "title": "垂直" },
+            { "name": "horizontal", "title": "水平" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "显示方向",
+        "defaultValue": "horizontal"
+      },
+      "align-center": {
+        "title": "居中对齐",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "进行居中对齐",
+        "defaultValue": false
+      },
+      "simple": {
+        "title": "简洁风格",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否应用简洁风格",
+        "defaultValue": false
+      },
+      "process-status": {
+        "title": "进行状态",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "wait", "title": "等待" },
+            { "name": "process", "title": "进行中" },
+            { "name": "finish", "title": "完成" },
+            { "name": "error", "title": "错误" },
+            { "name": "success", "title": "成功" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "设置当前步骤的状态",
+        "defaultValue": "process"
+      },
+      "finish-status": {
+        "title": "结束状态",
+        "settingType": "el-select",
+        "attributes": {
+           "options": [
+            { "name": "wait", "title": "等待" },
+            { "name": "process", "title": "进行中" },
+            { "name": "finish", "title": "完成" },
+            { "name": "error", "title": "错误" },
+            { "name": "success", "title": "成功" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "设置结束步骤的状态",
+        "defaultValue": "success"
+      },
+      "space": {
+        "title": "间距",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "每个步骤的间距，不设置则自适应",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "步骤项",
+        "children": []
+      }
+    ]
+  },
+  "el-step": {
+    "attributes": {
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "标题",
+        "defaultValue": ""
+      },
+      "icon": {
+        "title": "图标",
+        "settingType": "EmIconSelector",
+        "attributes": {},
+        "description": "图标",
+        "defaultValue": ""
+      },
+      "description": {
+        "title": "描述",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "描述性文字",
+        "defaultValue": ""
+      },
+      "status": {
+        "title": "状态",
+        "settingType": "el-select",
+        "attributes": {
+           "options": [
+            { "name": "wait", "title": "等待" },
+            { "name": "process", "title": "进行中" },
+            { "name": "finish", "title": "完成" },
+            { "name": "error", "title": "错误" },
+            { "name": "success", "title": "成功" },
+            { "name": "", "title": "默认" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "设置当前步骤的状态",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "icon",
+        "title": "图标插槽",
+        "children": []
+      },
+      {
+        "name": "title",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "description",
+        "title": "描述插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-tabs": {
+    "attributes": {
+      "model-value": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值，选中选项卡的 name",
+        "defaultValue": ""
+      },
+      "type": {
+        "title": "风格类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "card", "title": "卡片化" },
+            { "name": "border-card", "title": "卡片化带边框" },
+            { "name": "", "title": "默认" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "风格类型",
+        "defaultValue": ""
+      },
+      "tab-position": {
+        "title": "位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "top", "title": "上" },
+            { "name": "right", "title": "右" },
+            { "name": "bottom", "title": "下" },
+            { "name": "left", "title": "左" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "选项卡所在位置",
+        "defaultValue": "top"
+      },
+      "stretch": {
+        "title": "自动撑开",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "标签的宽度是否自撑开",
+        "defaultValue": false
+      },
+      "closable": {
+        "title": "可关闭",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "标签是否可关闭",
+        "defaultValue": false
+      },
+      "addable": {
+        "title": "可增加",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "标签是否可增加",
+        "defaultValue": false
+      },
+      "editable": {
+        "title": "可编辑",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "标签是否同时可增加和关闭",
+        "defaultValue": false
+      }
+    },
+    "events": [
+      {
+        "name": "tab-click",
+        "title": "标签点击",
+        "description": "tab 被选中时触发"
+      },
+      {
+        "name": "tab-change",
+        "title": "选中改变",
+        "description": "activeName 改变时触发"
+      },
+      {
+        "name": "tab-remove",
+        "title": "标签移除",
+        "description": "点击 tab 移除按钮后触发"
+      },
+      {
+        "name": "tab-add",
+        "title": "标签增加",
+        "description": "点击 tab 新增按钮后触发"
+      },
+      {
+        "name": "edit",
+        "title": "编辑",
+        "description": "点击 tab 新增或移除按钮后触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "标签页面",
+        "children": []
+      }
+    ]
+  },
+  "el-tab-pane": {
+    "attributes": {
+      "label": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "选项卡标题",
+        "defaultValue": ""
+      },
+      "closable": {
+        "title": "可关闭",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "标签是否可关闭",
+        "defaultValue": false
+      },
+      "name": {
+        "title": "名称",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "与选项卡绑定值对应的标识符",
+        "defaultValue": ""
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "lazy": {
+        "title": "延迟渲染",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "标签是否延迟渲染",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "label",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  },
+  "el-menu": {
+    "attributes": {
+      "mode": {
+        "title": "模式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "horizontal", "title": "水平" },
+            { "name": "vertical", "title": "垂直" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "模式",
+        "defaultValue": "vertical"
+      },
+      "collapse": {
+        "title": "折叠",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否水平折叠收起菜单（仅在 mode 为 vertical 时可用）",
+        "defaultValue": false
+      },
+      "background-color": {
+        "title": "背景色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "菜单的背景色（仅 mode 为 vertical 时有效）",
+        "defaultValue": "#ffffff"
+      },
+      "text-color": {
+        "title": "文字颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "菜单的文字颜色（仅 mode 为 vertical 时有效）",
+        "defaultValue": "#303133"
+      },
+      "active-text-color": {
+        "title": "激活文字颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "当前激活菜单的文字颜色（仅 mode 为 vertical 时有效）",
+        "defaultValue": "#409EFF"
+      },
+      "unique-opened": {
+        "title": "手风琴模式",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否只保持一个子菜单的展开",
+        "defaultValue": false
+      },
+      "menu-trigger": {
+        "title": "触发方式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "hover", "title": "悬停" },
+            { "name": "click", "title": "点击" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "子菜单触发方式（仅在 mode 为 horizontal 时有效）",
+        "defaultValue": "hover"
+      },
+      "router": {
+        "title": "路由模式",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否使用 vue-router 的模式，启用该模式会在激活导航时以 index 作为 path 进行路由跳转",
+        "defaultValue": false
+      },
+      "collapse-transition": {
+        "title": "折叠动画",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否开启折叠动画",
+        "defaultValue": true
+      },
+      "ellipsis": {
+        "title": "省略",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否开启省略功能（仅在 mode 为 horizontal 时有效）",
+        "defaultValue": true
+      }
+    },
+    "events": [
+      {
+        "name": "select",
+        "title": "选中菜单",
+        "description": "菜单激活回调"
+      },
+      {
+        "name": "open",
+        "title": "展开菜单",
+        "description": "sub-menu 展开的回调"
+      },
+      {
+        "name": "close",
+        "title": "收起菜单",
+        "description": "sub-menu 收起的回调"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "菜单项",
+        "children": []
+      }
+    ]
+  },
+  "el-sub-menu": {
+    "attributes": {
+      "index": {
+        "title": "唯一标志",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "唯一标志",
+        "defaultValue": ""
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "show-timeout": {
+        "title": "展开延时",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "展开子菜单的延时",
+        "defaultValue": 300
+      },
+      "hide-timeout": {
+        "title": "隐藏延时",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "隐藏子菜单的延时",
+        "defaultValue": 300
+      },
+      "popper-class": {
+        "title": "弹层类名",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "弹出菜单的自定义类名",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "title",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "子菜单项",
+        "children": []
+      }
+    ]
+  },
+  "el-menu-item": {
+    "attributes": {
+      "index": {
+        "title": "唯一标志",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "唯一标志",
+        "defaultValue": ""
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "route": {
+        "title": "路由对象",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Vue Router 路径对象",
+        "defaultValue": ""
+      }
+    },
+    "events": [
+      {
+        "name": "click",
+        "title": "点击",
+        "description": "点击时触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "title",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  },
+  "el-menu-item-group": {
+    "attributes": {
+      "title": {
+        "title": "分组标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "分组标题",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "title",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "菜单项",
+        "children": []
+      }
+    ]
+  },
+  "el-anchor": {
+    "attributes": {
+      "container": {
+        "title": "滚动容器",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "滚动容器，指定滚动容器的选择器或元素，默认为 window",
+        "defaultValue": ""
+      },
+      "offset": {
+        "title": "偏移量",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "锚点距离窗口顶部的偏移量",
+        "defaultValue": 0
+      },
+      "bound": {
+        "title": "边界距离",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "锚点链接被激活的边界距离",
+        "defaultValue": 15
+      },
+      "duration": {
+        "title": "滚动时长",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "滚动动画时长",
+        "defaultValue": 300
+      },
+      "marker": {
+        "title": "显示标记",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示左侧标记",
+        "defaultValue": true
+      },
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "default", "title": "默认" },
+            { "name": "underline", "title": "下划线" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "锚点类型",
+        "defaultValue": "default"
+      },
+      "direction": {
+        "title": "方向",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "vertical", "title": "垂直" },
+            { "name": "horizontal", "title": "水平" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "锚点方向",
+        "defaultValue": "vertical"
+      },
+      "loop": {
+        "title": "循环",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否开启循环",
+        "defaultValue": false
+      }
+    },
+    "events": [
+      {
+        "name": "change",
+        "title": "锚点改变",
+        "description": "锚点链接改变时触发"
+      },
+      {
+        "name": "click",
+        "title": "点击",
+        "description": "点击锚点链接时触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "锚点链接",
+        "children": []
+      }
+    ]
+  },
+  "el-anchor-link": {
+    "attributes": {
+      "href": {
+        "title": "锚点目标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "锚点链接的目标",
+        "defaultValue": ""
+      },
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "锚点链接标题",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "子链接",
+        "children": []
+      },
+      {
+        "name": "sub-link",
+        "title": "子链接插槽",
+        "children": []
+      }
+    ]
+  }
+}

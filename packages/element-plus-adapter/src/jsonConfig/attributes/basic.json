@@ -1,0 +1,1042 @@
+{
+  "el-button": {
+    "attributes": {
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "primary",
+              "title": "主要"
+            },
+            {
+              "name": "success",
+              "title": "成功"
+            },
+            {
+              "name": "warning",
+              "title": "警告"
+            },
+            {
+              "name": "danger",
+              "title": "危险"
+            },
+            {
+              "name": "info",
+              "title": "信息"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "按钮类型",
+        "defaultValue": "primary"
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "按钮尺寸",
+        "defaultValue": "default"
+      },
+      "plain": {
+        "title": "朴素按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为朴素按钮",
+        "defaultValue": false
+      },
+      "text": {
+        "title": "文字按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为文字按钮",
+        "defaultValue": false
+      },
+      "bg": {
+        "title": "显示背景",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示文字按钮背景颜色",
+        "defaultValue": false
+      },
+      "link": {
+        "title": "链接按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为链接按钮",
+        "defaultValue": false
+      },
+      "round": {
+        "title": "圆角按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为圆角按钮",
+        "defaultValue": false
+      },
+      "circle": {
+        "title": "圆形按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为圆形按钮",
+        "defaultValue": false
+      },
+      "loading": {
+        "title": "加载中",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为加载中状态",
+        "defaultValue": false
+      },
+      "loadingIcon": {
+        "title": "加载图标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "自定义加载中图标",
+        "defaultValue": ""
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "icon": {
+        "title": "图标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "图标组件",
+        "defaultValue": ""
+      },
+      "autofocus": {
+        "title": "自动聚焦",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "原生 autofocus 属性",
+        "defaultValue": false
+      },
+      "nativeType": {
+        "title": "原生类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "button",
+              "title": "按钮"
+            },
+            {
+              "name": "submit",
+              "title": "提交"
+            },
+            {
+              "name": "reset",
+              "title": "重置"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "原生 type 属性",
+        "defaultValue": "button"
+      },
+      "color": {
+        "title": "自定义颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "自定义按钮颜色",
+        "defaultValue": ""
+      },
+      "dark": {
+        "title": "暗黑模式",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为暗黑模式",
+        "defaultValue": false
+      },
+      "autoInsertSpace": {
+        "title": "自动插入空格",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "自动在两个中文字符之间插入空格",
+        "defaultValue": false
+      },
+      "tag": {
+        "title": "自定义标签",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "自定义元素标签",
+        "defaultValue": "button"
+      }
+    },
+    "events": [
+      {
+        "name": "click",
+        "title": "点击时触发",
+        "description": "按钮点击时触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      },
+      {
+        "name": "loading",
+        "title": "加载插槽",
+        "children": []
+      },
+      {
+        "name": "icon",
+        "title": "图标插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-button-group": {
+    "attributes": {
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "primary",
+              "title": "主要"
+            },
+            {
+              "name": "success",
+              "title": "成功"
+            },
+            {
+              "name": "warning",
+              "title": "警告"
+            },
+            {
+              "name": "danger",
+              "title": "危险"
+            },
+            {
+              "name": "info",
+              "title": "信息"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "按钮类型",
+        "defaultValue": "primary"
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "按钮尺寸",
+        "defaultValue": "default"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [],
+        "canDrag": [
+          "el-button"
+        ]
+      }
+    ]
+  },
+  "el-container": {
+    "attributes": {
+      "direction": {
+        "title": "排列方向",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "horizontal",
+              "title": "水平"
+            },
+            {
+              "name": "vertical",
+              "title": "垂直"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "子元素的排列方向",
+        "defaultValue": "horizontal"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-header": {
+    "attributes": {
+      "height": {
+        "title": "高度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "顶栏高度",
+        "defaultValue": "60px"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-aside": {
+    "attributes": {
+      "width": {
+        "title": "宽度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "侧边栏宽度",
+        "defaultValue": "300px"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-main": {
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-footer": {
+    "attributes": {
+      "height": {
+        "title": "高度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "底栏高度",
+        "defaultValue": "60px"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-icon": {
+    "attributes": {
+      "icon": {
+        "title": "图标",
+        "settingType": "EmIconSelector",
+        "attributes": {},
+        "description": "图标组件",
+        "defaultValue": "Edit"
+      },
+      "size": {
+        "title": "大小",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "图标大小",
+        "defaultValue": 20
+      },
+      "color": {
+        "title": "颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "图标颜色",
+        "defaultValue": "#409eff"
+      }
+    },
+    "slots": []
+  },
+  "el-row": {
+    "attributes": {
+      "gutter": {
+        "title": "栅格间距",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0,
+          "step": 1
+        },
+        "description": "栅格间隔（像素）",
+        "defaultValue": 10
+      },
+      "justify": {
+        "title": "水平排列",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "start",
+              "title": "靠左"
+            },
+            {
+              "name": "center",
+              "title": "居中"
+            },
+            {
+              "name": "end",
+              "title": "靠右"
+            },
+            {
+              "name": "space-between",
+              "title": "两端对齐"
+            },
+            {
+              "name": "space-around",
+              "title": "等间距"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "水平排列方式",
+        "defaultValue": "start"
+      },
+      "align": {
+        "title": "垂直对齐",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "top",
+              "title": "顶部"
+            },
+            {
+              "name": "middle",
+              "title": "中部"
+            },
+            {
+              "name": "bottom",
+              "title": "底部"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "垂直对齐方式",
+        "defaultValue": "top"
+      },
+      "tag": {
+        "title": "自定义标签",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "自定义元素标签",
+        "defaultValue": "div"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "50px"
+        },
+        "children": []
+      }
+    ]
+  },
+  "el-col": {
+    "attributes": {
+      "span": {
+        "title": "列跨度",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 1,
+          "max": 24
+        },
+        "description": "列所占栅格数（1-24）",
+        "defaultValue": 12
+      },
+      "offset": {
+        "title": "左侧偏移",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0,
+          "max": 24
+        },
+        "description": "左侧偏移格数",
+        "defaultValue": 0
+      },
+      "push": {
+        "title": "向右移动",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0,
+          "max": 24
+        },
+        "description": "向右移动格数",
+        "defaultValue": 0
+      },
+      "pull": {
+        "title": "向左移动",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0,
+          "max": 24
+        },
+        "description": "向左移动格数",
+        "defaultValue": 0
+      },
+      "tag": {
+        "title": "自定义标签",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "自定义元素标签",
+        "defaultValue": "div"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "50px"
+        },
+        "children": []
+      }
+    ]
+  },
+  "el-link": {
+    "attributes": {
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "primary",
+              "title": "主要"
+            },
+            {
+              "name": "success",
+              "title": "成功"
+            },
+            {
+              "name": "warning",
+              "title": "警告"
+            },
+            {
+              "name": "danger",
+              "title": "危险"
+            },
+            {
+              "name": "info",
+              "title": "信息"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "链接类型",
+        "defaultValue": "primary"
+      },
+      "underline": {
+        "title": "下划线",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示下划线",
+        "defaultValue": true
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用状态",
+        "defaultValue": false
+      },
+      "href": {
+        "title": "链接地址",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "原生 href 属性",
+        "defaultValue": ""
+      },
+      "target": {
+        "title": "打开方式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "_blank",
+              "title": "新窗口"
+            },
+            {
+              "name": "_parent",
+              "title": "父窗口"
+            },
+            {
+              "name": "_self",
+              "title": "当前窗口"
+            },
+            {
+              "name": "_top",
+              "title": "顶层窗口"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "原生 target 属性",
+        "defaultValue": "_blank"
+      },
+      "icon": {
+        "title": "图标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "图标组件",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      },
+      {
+        "name": "icon",
+        "title": "图标插槽",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "click",
+        "title": "点击时触发",
+        "description": "链接点击时触发"
+      }
+    ]
+  },
+  "el-text": {
+    "attributes": {
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "primary",
+              "title": "主要"
+            },
+            {
+              "name": "success",
+              "title": "成功"
+            },
+            {
+              "name": "warning",
+              "title": "警告"
+            },
+            {
+              "name": "danger",
+              "title": "危险"
+            },
+            {
+              "name": "info",
+              "title": "信息"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "文本类型",
+        "defaultValue": "primary"
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "文本尺寸",
+        "defaultValue": "default"
+      },
+      "truncated": {
+        "title": "截断显示",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "显示省略号",
+        "defaultValue": false
+      },
+      "tag": {
+        "title": "自定义标签",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "自定义元素标签",
+        "defaultValue": "span"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-scrollbar": {
+    "attributes": {
+      "height": {
+        "title": "高度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "滚动条高度",
+        "defaultValue": "400px"
+      },
+      "maxHeight": {
+        "title": "最大高度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "滚动条最大高度",
+        "defaultValue": ""
+      },
+      "native": {
+        "title": "原生滚动",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否使用原生滚动行为",
+        "defaultValue": false
+      },
+      "wrapStyle": {
+        "title": "包裹层样式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "包裹容器的自定义样式",
+        "defaultValue": ""
+      },
+      "viewStyle": {
+        "title": "视图样式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "视图区域的自定义样式",
+        "defaultValue": ""
+      },
+      "tag": {
+        "title": "自定义标签",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "视图的自定义标签",
+        "defaultValue": "div"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-space": {
+    "attributes": {
+      "direction": {
+        "title": "排列方向",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "vertical",
+              "title": "垂直"
+            },
+            {
+              "name": "horizontal",
+              "title": "水平"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "间距方向",
+        "defaultValue": "horizontal"
+      },
+      "alignment": {
+        "title": "对齐方式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "start",
+              "title": "头部对齐"
+            },
+            {
+              "name": "end",
+              "title": "尾部对齐"
+            },
+            {
+              "name": "center",
+              "title": "居中对齐"
+            },
+            {
+              "name": "baseline",
+              "title": "基线对齐"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "对齐方式",
+        "defaultValue": "start"
+      },
+      "size": {
+        "title": "间距大小",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "small",
+              "title": "小"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "large",
+              "title": "大"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "间距大小",
+        "defaultValue": "small"
+      },
+      "wrap": {
+        "title": "自动换行",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否自动换行",
+        "defaultValue": false
+      },
+      "fill": {
+        "title": "充满容器",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "子元素是否自动填充容器",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-splitter": {
+    "attributes": {
+      "layout": {
+        "title": "布局方向",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "horizontal",
+              "title": "水平"
+            },
+            {
+              "name": "vertical",
+              "title": "垂直"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "面板的布局方向",
+        "defaultValue": "horizontal"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "resize-start",
+        "title": "开始拖拽",
+        "description": "拖拽开始时触发"
+      },
+      {
+        "name": "resize",
+        "title": "拖拽中",
+        "description": "拖拽进行中触发"
+      },
+      {
+        "name": "resize-end",
+        "title": "拖拽结束",
+        "description": "拖拽结束时触发"
+      }
+    ]
+  },
+  "el-splitter-panel": {
+    "attributes": {
+      "size": {
+        "title": "初始大小",
+        "settingType": "el-input",
+        "attributes": {
+          "placeholder": "例如: 30% 或 200px"
+        },
+        "description": "面板的初始大小",
+        "defaultValue": ""
+      },
+      "min": {
+        "title": "最小尺寸",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "面板的最小尺寸 (px)",
+        "defaultValue": 0
+      },
+      "max": {
+        "title": "最大尺寸",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "面板的最大尺寸 (px)",
+        "defaultValue": 0
+      },
+      "collapsible": {
+        "title": "可折叠",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否允许折叠面板",
+        "defaultValue": false
+      },
+      "resizable": {
+        "title": "可调整大小",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否允许调整大小",
+        "defaultValue": true
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "em-vue-page-designer-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "play": "npm run dev -w @em-designer/playground",
+    "build:core": "npm run build -w em-vue-page-designer",
+    "docs:dev": "npm run dev -w @em-designer/docs",
+    "docs:build": "npm run build -w @em-designer/docs",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^9.12.0",
+    "eslint-plugin-vue": "^10.6.2",
+    "prettier": "^3.7.4"
+  }
+}

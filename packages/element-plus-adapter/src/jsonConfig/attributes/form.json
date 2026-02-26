@@ -1,0 +1,3321 @@
+{
+  "el-autocomplete": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "placeholder": {
+        "title": "占位文本",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框占位文本",
+        "defaultValue": "请输入内容"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清除按钮",
+        "defaultValue": false
+      },
+      "debounce": {
+        "title": "防抖延时",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "获取输入建议的去抖延时，单位毫秒",
+        "defaultValue": 300
+      },
+      "placement": {
+        "title": "弹出位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "top",
+              "title": "上方"
+            },
+            {
+              "name": "top-start",
+              "title": "上左"
+            },
+            {
+              "name": "top-end",
+              "title": "上右"
+            },
+            {
+              "name": "bottom",
+              "title": "下方"
+            },
+            {
+              "name": "bottom-start",
+              "title": "下左"
+            },
+            {
+              "name": "bottom-end",
+              "title": "下右"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "菜单弹出位置",
+        "defaultValue": "bottom-start"
+      },
+      "triggerOnFocus": {
+        "title": "聚焦触发",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "输入框获得焦点时是否自动弹出建议",
+        "defaultValue": true
+      },
+      "selectWhenUnmatched": {
+        "title": "未匹配选择",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "在没有匹配建议时，按回车是否触发 select 事件",
+        "defaultValue": false
+      },
+      "label": {
+        "title": "输入框标签",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框关联的 label 文字",
+        "defaultValue": ""
+      },
+      "valueKey": {
+        "title": "键名",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入建议对象中用于显示的键名",
+        "defaultValue": "value"
+      },
+      "highlightFirstItem": {
+        "title": "高亮首项",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否默认高亮第一项",
+        "defaultValue": false
+      },
+      "fitInputWidth": {
+        "title": "宽度自适应",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "下拉列表宽度是否与输入框相同",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "description": "自定义输入建议内容",
+        "children": []
+      },
+      {
+        "name": "prefix",
+        "title": "前缀插槽",
+        "children": []
+      },
+      {
+        "name": "suffix",
+        "title": "后缀插槽",
+        "children": []
+      },
+      {
+        "name": "prepend",
+        "title": "前置内容",
+        "children": []
+      },
+      {
+        "name": "append",
+        "title": "后置内容",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "select",
+        "title": "选中建议",
+        "description": "点击选中建议项时触发"
+      },
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "在 Input 值改变时触发"
+      },
+      {
+        "name": "input",
+        "title": "输入时",
+        "description": "在 Input 值改变时触发"
+      },
+      {
+        "name": "focus",
+        "title": "聚焦",
+        "description": "获得焦点时触发"
+      },
+      {
+        "name": "blur",
+        "title": "失焦",
+        "description": "失去焦点时触发"
+      },
+      {
+        "name": "clear",
+        "title": "清空",
+        "description": "在点击由 clearable 属性生成的清空按钮时触发"
+      }
+    ]
+  },
+  "el-cascader": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "options": {
+        "title": "选项数据",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "object",
+          "buttonLabel": "配置选项",
+          "columnsDef": [
+            {
+              "prop": "value",
+              "label": "值",
+              "type": "string"
+            },
+            {
+              "prop": "label",
+              "label": "标签",
+              "type": "string"
+            },
+            {
+              "prop": "disabled",
+              "label": "禁用",
+              "type": "boolean"
+            },
+            {
+              "prop": "children",
+              "label": "子选项",
+              "type": "array",
+              "itemType": "object",
+              "itemConfig": [
+                {
+                  "prop": "value",
+                  "label": "值",
+                  "type": "string"
+                },
+                {
+                  "prop": "label",
+                  "label": "标签",
+                  "type": "string"
+                },
+                {
+                  "prop": "disabled",
+                  "label": "禁用",
+                  "type": "boolean"
+                },
+                {
+                  "prop": "children",
+                  "label": "子选项",
+                  "type": "array",
+                  "itemType": "object",
+                  "itemConfig": [
+                    {
+                      "prop": "value",
+                      "label": "值",
+                      "type": "string"
+                    },
+                    {
+                      "prop": "label",
+                      "label": "标签",
+                      "type": "string"
+                    },
+                    {
+                      "prop": "disabled",
+                      "label": "禁用",
+                      "type": "boolean"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "description": "可选项数据源",
+        "defaultValue": []
+      },
+      "props": {
+        "title": "配置选项",
+        "settingType": "EmObjectEditor",
+        "attributes": {},
+        "description": "配置选项",
+        "defaultValue": {}
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "尺寸",
+        "defaultValue": "large"
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框占位文本",
+        "defaultValue": "请选择"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否支持清空选项",
+        "defaultValue": true
+      },
+      "showAllLevels": {
+        "title": "显示完整路径",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "输入框中是否显示选中值的完整路径",
+        "defaultValue": true
+      },
+      "collapseTags": {
+        "title": "折叠标签",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "多选模式下是否折叠Tag",
+        "defaultValue": false
+      },
+      "separator": {
+        "title": "分隔符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "选项分隔符",
+        "defaultValue": "/"
+      },
+      "filterable": {
+        "title": "可搜索",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可搜索选项",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      },
+      {
+        "name": "empty",
+        "title": "空数据插槽",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "当绑定值变化时触发"
+      },
+      {
+        "name": "expand-change",
+        "title": "节点展开",
+        "description": "当展开节点发生变化时触发"
+      },
+      {
+        "name": "blur",
+        "title": "失焦",
+        "description": "当失去焦点时触发"
+      },
+      {
+        "name": "focus",
+        "title": "聚焦",
+        "description": "当获得焦点时触发"
+      }
+    ]
+  },
+  "el-checkbox-group": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "options": {
+        "title": "选项",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "object",
+          "buttonLabel": "配置选项",
+          "columnsDef": [
+            {
+              "prop": "label",
+              "label": "标签",
+              "type": "string"
+            },
+            {
+              "prop": "value",
+              "label": "值",
+              "type": "string"
+            },
+            {
+              "prop": "disabled",
+              "label": "禁用",
+              "type": "boolean"
+            }
+          ]
+        },
+        "description": "多选框选项",
+        "defaultValue": []
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "多选框组尺寸",
+        "defaultValue": "large"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "min": {
+        "title": "最小选择数",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "可被勾选的 checkbox 的最小数量",
+        "defaultValue": 0
+      },
+      "max": {
+        "title": "最大选择数",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "可被勾选的 checkbox 的最大数量",
+        "defaultValue": 0
+      },
+      "textColor": {
+        "title": "文本颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "按钮形式的 Checkbox 激活时的文本颜色",
+        "defaultValue": ""
+      },
+      "fill": {
+        "title": "填充色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "按钮形式的 Checkbox 激活时的填充色和边框色",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-checkbox": {
+    "attributes": {
+      "label": {
+        "title": "Label",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "选中状态的值",
+        "defaultValue": ""
+      },
+      "trueLabel": {
+        "title": "选中值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "选中时的值",
+        "defaultValue": ""
+      },
+      "falseLabel": {
+        "title": "未选中值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "没有选中时的值",
+        "defaultValue": ""
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "border": {
+        "title": "边框",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示边框",
+        "defaultValue": false
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "尺寸",
+        "defaultValue": "large"
+      },
+      "checked": {
+        "title": "当前是否勾选",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "当前是否勾选",
+        "defaultValue": false
+      },
+      "indeterminate": {
+        "title": "不确定状态",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "设置不确定状态，仅负责样式控制",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-color-picker": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "尺寸",
+        "defaultValue": "large"
+      },
+      "showAlpha": {
+        "title": "透明度",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否支持透明度选择",
+        "defaultValue": false
+      },
+      "colorFormat": {
+        "title": "颜色格式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "hsl",
+              "title": "HSL"
+            },
+            {
+              "name": "hsv",
+              "title": "HSV"
+            },
+            {
+              "name": "hex",
+              "title": "HEX"
+            },
+            {
+              "name": "rgb",
+              "title": "RGB"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "写入 v-model 的颜色格式",
+        "defaultValue": "hsl"
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "当绑定值变化时触发"
+      },
+      {
+        "name": "active-change",
+        "title": "面板值改变",
+        "description": "面板中当前显示的颜色发生改变时触发"
+      }
+    ]
+  },
+  "el-date-picker": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ],
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        }
+      },
+      "type": {
+        "title": "选择类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "date",
+              "title": "日期"
+            },
+            {
+              "name": "datetime",
+              "title": "日期时间"
+            },
+            {
+              "name": "daterange",
+              "title": "日期范围"
+            },
+            {
+              "name": "datetimerange",
+              "title": "日期时间范围"
+            },
+            {
+              "name": "month",
+              "title": "月份"
+            },
+            {
+              "name": "year",
+              "title": "年份"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "选择器类型",
+        "defaultValue": "date"
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框占位提示",
+        "defaultValue": "选择日期"
+      },
+      "format": {
+        "title": "显示格式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "显示在输入框中的格式",
+        "defaultValue": "YYYY-MM-DD"
+      },
+      "valueFormat": {
+        "title": "值格式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值的格式",
+        "defaultValue": "YYYY-MM-DD"
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清空按钮",
+        "defaultValue": true
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "禁用日期选择器",
+        "defaultValue": false
+      }
+    },
+    "slots": []
+  },
+  "el-form": {
+    "attributes": {
+      "model": {
+        "title": "数据对象",
+        "settingType": "EmObjectEditor",
+        "attributes": {},
+        "description": "表单数据对象",
+        "defaultValue": "",
+        "attributeSettings": {
+          "type": "reference"
+        }
+      },
+      "rules": {
+        "title": "验证规则",
+        "settingType": "EmRulesEditor",
+        "attributes": {},
+        "description": "表单验证规则",
+        "defaultValue": {}
+      },
+      "labelPosition": {
+        "title": "标签位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "left",
+              "title": "左"
+            },
+            {
+              "name": "right",
+              "title": "右"
+            },
+            {
+              "name": "top",
+              "title": "上"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "表单标签位置",
+        "defaultValue": "left"
+      },
+      "labelWidth": {
+        "title": "标签宽度",
+        "settingType": "el-input",
+        "attributes": {
+          "placeholder": "例如 100px"
+        },
+        "description": "标签宽度，如 100px",
+        "defaultValue": "100px"
+      },
+      "inline": {
+        "title": "行内表单",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为行内表单",
+        "defaultValue": false
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "组件尺寸",
+        "defaultValue": "default"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用整表单",
+        "defaultValue": false
+      },
+      "labelSuffix": {
+        "title": "标签后缀",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "表单域标签的后缀",
+        "defaultValue": ""
+      },
+      "hideRequiredAsterisk": {
+        "title": "隐藏必填星号",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否隐藏必填字段标签旁边的红色星号",
+        "defaultValue": false
+      },
+      "requireAsteriskPosition": {
+        "title": "星号位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "left",
+              "title": "左"
+            },
+            {
+              "name": "right",
+              "title": "右"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "星号的位置",
+        "defaultValue": "left"
+      },
+      "showMessage": {
+        "title": "显示校验信息",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示校验错误信息",
+        "defaultValue": true
+      },
+      "inlineMessage": {
+        "title": "行内校验信息",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否以行内形式展示校验信息",
+        "defaultValue": false
+      },
+      "statusIcon": {
+        "title": "校验状态图标",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否在输入框中显示校验结果反馈图标",
+        "defaultValue": false
+      },
+      "validateOnRuleChange": {
+        "title": "规则改变时校验",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否在 rules 属性改变后立即触发一次验证",
+        "defaultValue": true
+      },
+      "scrollToError": {
+        "title": "滚动到错误项",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "当校验失败时，滚动到第一个错误表单项",
+        "defaultValue": false
+      },
+      "scrollIntoViewOptions": {
+        "title": "滚动配置",
+        "settingType": "EmObjectEditor",
+        "attributes": {
+          "config": [
+            {
+              "key": "behavior",
+              "label": "行为",
+              "type": "select",
+              "options": [
+                {
+                  "label": "smooth",
+                  "value": "smooth"
+                },
+                {
+                  "label": "auto",
+                  "value": "auto"
+                }
+              ]
+            },
+            {
+              "key": "block",
+              "label": "垂直对齐",
+              "type": "select",
+              "options": [
+                {
+                  "label": "start",
+                  "value": "start"
+                },
+                {
+                  "label": "center",
+                  "value": "center"
+                },
+                {
+                  "label": "end",
+                  "value": "end"
+                },
+                {
+                  "label": "nearest",
+                  "value": "nearest"
+                }
+              ]
+            },
+            {
+              "key": "inline",
+              "label": "水平对齐",
+              "type": "select",
+              "options": [
+                {
+                  "label": "start",
+                  "value": "start"
+                },
+                {
+                  "label": "center",
+                  "value": "center"
+                },
+                {
+                  "label": "end",
+                  "value": "end"
+                },
+                {
+                  "label": "nearest",
+                  "value": "nearest"
+                }
+              ]
+            }
+          ],
+          "buttonLabel": "配置滚动"
+        },
+        "description": "当校验失败时，滚动到第一个错误表单项时的配置项",
+        "defaultValue": {}
+      }
+    },
+    "events": [
+      {
+        "name": "validate",
+        "title": "校验触发",
+        "description": "任一表单项被校验后触发"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [],
+        "designStyle": {
+          "min-height": "300px"
+        }
+      }
+    ]
+  },
+  "el-form-item": {
+    "attributes": {
+      "label": {
+        "title": "标签",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "表单项标签",
+        "defaultValue": "标签",
+        "rules": [
+          {
+            "required": true,
+            "message": "标签不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "prop": {
+        "title": "字段名",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "用于校验/绑定的字段名",
+        "defaultValue": "",
+        "rules": [
+          {
+            "required": true,
+            "message": "字段名不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "required": {
+        "title": "必填",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否必填",
+        "defaultValue": false
+      },
+      "labelWidth": {
+        "title": "标签宽度",
+        "settingType": "el-input",
+        "attributes": {
+          "placeholder": "如 100px"
+        },
+        "description": "覆盖表单的标签宽度",
+        "defaultValue": ""
+      },
+      "showMessage": {
+        "title": "显示校验信息",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示校验错误信息",
+        "defaultValue": true
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-input": {
+    "attributes": {
+      "modelValue": {
+        "title": "模型值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框绑定的模型值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "模型值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "text",
+              "title": "文本"
+            },
+            {
+              "name": "textarea",
+              "title": "多行文本"
+            },
+            {
+              "name": "password",
+              "title": "密码"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "输入框类型",
+        "defaultValue": "text"
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "组件尺寸",
+        "defaultValue": "large"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "readonly": {
+        "title": "只读",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否只读",
+        "defaultValue": false
+      },
+      "maxlength": {
+        "title": "最大长度",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "原生属性，最大输入长度",
+        "defaultValue": 0
+      },
+      "minlength": {
+        "title": "最小长度",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "原生属性，最小输入长度",
+        "defaultValue": 0
+      },
+      "showWordLimit": {
+        "title": "显示字数统计",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "显示输入字数统计（需设置最大长度）",
+        "defaultValue": false
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框的占位符",
+        "defaultValue": "请输入",
+        "rules": [
+          {
+            "required": true,
+            "message": "占位符不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清空按钮",
+        "defaultValue": false
+      },
+      "clearIcon": {
+        "title": "清空图标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "自定义清空图标（图标名称或组件引用）",
+        "defaultValue": ""
+      },
+      "showPassword": {
+        "title": "显示密码切换",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示切换密码显示的图标，仅当 type 为 password 时生效",
+        "defaultValue": false
+      },
+      "prefixIcon": {
+        "title": "前缀图标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框头部图标（图标名称或组件引用）",
+        "defaultValue": ""
+      },
+      "suffixIcon": {
+        "title": "后缀图标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框尾部图标（图标名称或组件引用）",
+        "defaultValue": ""
+      },
+      "rows": {
+        "title": "行数",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 1
+        },
+        "description": "输入框行数，仅 type 为 textarea 时有效",
+        "defaultValue": 0
+      },
+      "autosize": {
+        "title": "自适应高度",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "自适应内容高度，仅 type 为 textarea 时有效",
+        "defaultValue": false
+      },
+      "autocomplete": {
+        "title": "自动完成",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "off",
+              "title": "关闭"
+            },
+            {
+              "name": "on",
+              "title": "开启"
+            },
+            {
+              "name": "email",
+              "title": "邮箱"
+            },
+            {
+              "name": "username",
+              "title": "用户名"
+            },
+            {
+              "name": "new-password",
+              "title": "新密码"
+            },
+            {
+              "name": "current-password",
+              "title": "当前密码"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "原生 autocomplete 属性",
+        "defaultValue": "off"
+      },
+      "name": {
+        "title": "原生名称",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "原生属性 name",
+        "defaultValue": ""
+      },
+      "tabindex": {
+        "title": "Tab 顺序",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "原生属性 tabindex",
+        "defaultValue": 0
+      },
+      "validateEvent": {
+        "title": "触发表单校验",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "输入时是否触发表单校验",
+        "defaultValue": false
+      },
+      "inputStyle": {
+        "title": "输入框样式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框内部样式（字符串或 JSON）",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "prefix",
+        "title": "头部内容",
+        "children": []
+      },
+      {
+        "name": "suffix",
+        "title": "尾部内容",
+        "children": []
+      },
+      {
+        "name": "append",
+        "title": "尾部追加内容",
+        "children": []
+      },
+      {
+        "name": "prepend",
+        "title": "头部前置内容",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "blur",
+        "title": "失焦时触发",
+        "description": "输入框失去焦点时触发"
+      },
+      {
+        "name": "focus",
+        "title": "获得焦点时触发",
+        "description": "输入框获得焦点时触发"
+      }
+    ],
+    "directives": [
+      {
+        "name": "v-if",
+        "title": "条件渲染",
+        "description": "根据表达式的值来有条件地渲染元素"
+      },
+      {
+        "name": "v-show",
+        "title": "显示隐藏",
+        "description": "根据表达式的值来有条件地显示或隐藏元素"
+      }
+    ]
+  },
+  "el-input-number": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "min": {
+        "title": "最小值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "设置计数器允许的最小值",
+        "defaultValue": 0
+      },
+      "max": {
+        "title": "最大值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "设置计数器允许的最大值",
+        "defaultValue": 0
+      },
+      "step": {
+        "title": "步长",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "计数器步长",
+        "defaultValue": 0
+      },
+      "stepStrictly": {
+        "title": "严格步长",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否只能输入 step 的倍数",
+        "defaultValue": false
+      },
+      "precision": {
+        "title": "精度",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "数值精度",
+        "defaultValue": 0
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "计数器尺寸",
+        "defaultValue": "large"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "controls": {
+        "title": "控制按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否使用控制按钮",
+        "defaultValue": true
+      },
+      "controlsPosition": {
+        "title": "按钮位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "",
+              "title": "默认"
+            },
+            {
+              "name": "right",
+              "title": "右侧"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "控制按钮位置",
+        "defaultValue": ""
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框占位符",
+        "defaultValue": ""
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "绑定值被改变时触发"
+      },
+      {
+        "name": "blur",
+        "title": "失焦",
+        "description": "在组件 Input 失去焦点时触发"
+      },
+      {
+        "name": "focus",
+        "title": "聚焦",
+        "description": "在组件 Input 获得焦点时触发"
+      }
+    ]
+  },
+  "el-radio-group": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "options": {
+        "title": "选项",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "object",
+          "buttonLabel": "配置选项",
+          "columnsDef": [
+            {
+              "prop": "label",
+              "label": "标签",
+              "type": "string"
+            },
+            {
+              "prop": "value",
+              "label": "值",
+              "type": "string"
+            },
+            {
+              "prop": "disabled",
+              "label": "禁用",
+              "type": "boolean"
+            }
+          ]
+        },
+        "description": "单选框选项",
+        "defaultValue": []
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "单选框组尺寸",
+        "defaultValue": "large"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "textColor": {
+        "title": "文本颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "按钮形式的 Radio 激活时的文本颜色",
+        "defaultValue": ""
+      },
+      "fill": {
+        "title": "填充色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "按钮形式的 Radio 激活时的填充色和边框色",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "30px",
+          "min-width": "200px"
+        },
+        "children": []
+      }
+    ]
+  },
+  "el-radio": {
+    "attributes": {
+      "label": {
+        "title": "Label",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Radio 的 value",
+        "defaultValue": ""
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "尺寸",
+        "defaultValue": "large"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "border": {
+        "title": "边框",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示边框",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-rate": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "max": {
+        "title": "最大分值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "最大分值",
+        "defaultValue": 5
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为只读",
+        "defaultValue": false
+      },
+      "allowHalf": {
+        "title": "允许半选",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否允许半选",
+        "defaultValue": false
+      },
+      "showText": {
+        "title": "显示辅助文字",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示辅助文字",
+        "defaultValue": false
+      },
+      "showScore": {
+        "title": "显示分数",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示当前分数",
+        "defaultValue": false
+      },
+      "texts": {
+        "title": "辅助文字数组",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "simple",
+          "buttonLabel": "配置辅助文字"
+        },
+        "description": "辅助文字的数组",
+        "defaultValue": []
+      },
+      "colors": {
+        "title": "颜色数组",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "simple",
+          "buttonLabel": "配置颜色"
+        },
+        "description": "icon 的颜色。若传入数组，共有 3 个元素，为 3 个分段所对应的颜色",
+        "defaultValue": []
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "分值改变时触发"
+      }
+    ]
+  },
+  "el-select": {
+    "attributes": {
+      "options": {
+        "title": "选项",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "object",
+          "buttonLabel": "配置选项",
+          "columnsDef": [
+            {
+              "prop": "label",
+              "label": "标签",
+              "type": "string"
+            },
+            {
+              "prop": "value",
+              "label": "值",
+              "type": "string"
+            },
+            {
+              "prop": "disabled",
+              "label": "禁用",
+              "type": "boolean"
+            }
+          ]
+        },
+        "description": "选择框选项，支持数组或对象配置",
+        "defaultValue": "[]"
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "组件尺寸",
+        "defaultValue": "default"
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "选择框占位提示",
+        "defaultValue": "请选择"
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清空按钮",
+        "defaultValue": true
+      },
+      "multiple": {
+        "title": "多选",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否多选",
+        "defaultValue": false
+      },
+      "filterable": {
+        "title": "可搜索",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可搜索",
+        "defaultValue": false
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "禁用选择框",
+        "defaultValue": false
+      }
+    },
+    "slots": []
+  },
+  "el-slider": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "min": {
+        "title": "最小值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "最小值",
+        "defaultValue": 0
+      },
+      "max": {
+        "title": "最大值",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "最大值",
+        "defaultValue": 100
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "step": {
+        "title": "步长",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "步长",
+        "defaultValue": 1
+      },
+      "showInput": {
+        "title": "显示输入框",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示输入框，仅在非范围选择时有效",
+        "defaultValue": false
+      },
+      "showInputControls": {
+        "title": "显示输入框控制按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "在显示输入框的情况下，是否显示输入框的控制按钮",
+        "defaultValue": true
+      },
+      "showStops": {
+        "title": "显示间断点",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示间断点",
+        "defaultValue": false
+      },
+      "showTooltip": {
+        "title": "显示提示",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示 tooltip",
+        "defaultValue": true
+      },
+      "range": {
+        "title": "范围选择",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为范围选择",
+        "defaultValue": false
+      },
+      "vertical": {
+        "title": "垂直模式",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为垂直模式",
+        "defaultValue": false
+      },
+      "height": {
+        "title": "高度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Slider 高度，垂直模式必填",
+        "defaultValue": ""
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "值改变时触发"
+      },
+      {
+        "name": "input",
+        "title": "输入时",
+        "description": "数据改变时触发"
+      }
+    ]
+  },
+  "el-switch": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "loading": {
+        "title": "加载中",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示加载中",
+        "defaultValue": false
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "开关尺寸",
+        "defaultValue": "large"
+      },
+      "activeText": {
+        "title": "开启文本",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "switch 打开时的文字描述",
+        "defaultValue": ""
+      },
+      "inactiveText": {
+        "title": "关闭文本",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "switch 关闭时的文字描述",
+        "defaultValue": ""
+      },
+      "activeValue": {
+        "title": "开启值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "switch 打开时的值",
+        "defaultValue": true
+      },
+      "inactiveValue": {
+        "title": "关闭值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "switch 关闭时的值",
+        "defaultValue": false
+      },
+      "activeColor": {
+        "title": "开启颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "switch 打开时的背景色",
+        "defaultValue": ""
+      },
+      "inactiveColor": {
+        "title": "关闭颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "switch 关闭时的背景色",
+        "defaultValue": ""
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "switch 状态发生变化时的回调函数"
+      }
+    ]
+  },
+  "el-time-picker": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "readonly": {
+        "title": "只读",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "完全只读",
+        "defaultValue": false
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "editable": {
+        "title": "可输入",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "文本框可输入",
+        "defaultValue": true
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清除按钮",
+        "defaultValue": true
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "输入框尺寸",
+        "defaultValue": "large"
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "非范围选择时的占位内容",
+        "defaultValue": ""
+      },
+      "isRange": {
+        "title": "范围选择",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为时间范围选择",
+        "defaultValue": false
+      },
+      "arrowControl": {
+        "title": "箭头控制",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否使用箭头进行时间选择",
+        "defaultValue": false
+      },
+      "format": {
+        "title": "格式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "显示在输入框中的格式",
+        "defaultValue": "HH:mm:ss"
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "用户确认选定的值时触发"
+      },
+      {
+        "name": "blur",
+        "title": "失焦",
+        "description": "在组件 Input 失去焦点时触发"
+      },
+      {
+        "name": "focus",
+        "title": "聚焦",
+        "description": "在组件 Input 获得焦点时触发"
+      }
+    ]
+  },
+  "el-time-select": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "editable": {
+        "title": "可输入",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "文本框可输入",
+        "defaultValue": true
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清除按钮",
+        "defaultValue": true
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "large",
+              "title": "大"
+            },
+            {
+              "name": "default",
+              "title": "默认"
+            },
+            {
+              "name": "small",
+              "title": "小"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "输入框尺寸",
+        "defaultValue": "large"
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "占位内容",
+        "defaultValue": ""
+      },
+      "start": {
+        "title": "开始时间",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "开始时间",
+        "defaultValue": "09:00"
+      },
+      "end": {
+        "title": "结束时间",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "结束时间",
+        "defaultValue": "18:00"
+      },
+      "step": {
+        "title": "间隔时间",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "间隔时间",
+        "defaultValue": "00:30"
+      },
+      "minTime": {
+        "title": "最小时间",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "最小时间",
+        "defaultValue": ""
+      },
+      "maxTime": {
+        "title": "最大时间",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "最大时间",
+        "defaultValue": ""
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "用户确认选定的值时触发"
+      },
+      {
+        "name": "blur",
+        "title": "失焦",
+        "description": "在组件 Input 失去焦点时触发"
+      },
+      {
+        "name": "focus",
+        "title": "聚焦",
+        "description": "在组件 Input 获得焦点时触发"
+      }
+    ]
+  },
+  "el-upload": {
+    "attributes": {
+      "fileList": {
+        "title": "默认上传文件",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "默认上传文件",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": [],
+        "rules": [
+          {
+            "required": true,
+            "message": "默认上传文件不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "action": {
+        "title": "上传地址",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "请求 URL",
+        "rules": [
+          {
+            "required": true,
+            "message": "必填",
+            "trigger": "blur"
+          }
+        ],
+        "defaultValue": ""
+      },
+      "headers": {
+        "title": "请求头",
+        "settingType": "EmObjectEditor",
+        "attributes": {
+          "buttonLabel": "配置Header"
+        },
+        "description": "设置上传的请求头部",
+        "defaultValue": {}
+      },
+      "method": {
+        "title": "请求方法",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "设置上传请求方法",
+        "defaultValue": "post"
+      },
+      "multiple": {
+        "title": "多选",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否支持多选文件",
+        "defaultValue": false
+      },
+      "data": {
+        "title": "额外参数",
+        "settingType": "EmObjectEditor",
+        "attributes": {
+          "buttonLabel": "配置参数"
+        },
+        "description": "上传时附带的额外参数",
+        "defaultValue": {}
+      },
+      "name": {
+        "title": "文件名",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "上传的文件字段名",
+        "defaultValue": "file"
+      },
+      "withCredentials": {
+        "title": "携带 Cookie",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "支持发送 cookie 凭证信息",
+        "defaultValue": false
+      },
+      "showFileList": {
+        "title": "显示文件列表",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示已上传文件列表",
+        "defaultValue": true
+      },
+      "drag": {
+        "title": "拖拽上传",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否启用拖拽上传",
+        "defaultValue": false
+      },
+      "accept": {
+        "title": "接受类型",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "接受上传的文件类型",
+        "defaultValue": ""
+      },
+      "listType": {
+        "title": "列表类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "text",
+              "title": "文本列表"
+            },
+            {
+              "name": "picture",
+              "title": "图片列表"
+            },
+            {
+              "name": "picture-card",
+              "title": "图片卡片"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "文件列表的类型",
+        "defaultValue": "text"
+      },
+      "autoUpload": {
+        "title": "自动上传",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否在选取文件后立即进行上传",
+        "defaultValue": true
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否禁用",
+        "defaultValue": false
+      },
+      "limit": {
+        "title": "最大数量",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "最大允许上传个数",
+        "defaultValue": 0
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      },
+      {
+        "name": "trigger",
+        "title": "触发插槽",
+        "children": []
+      },
+      {
+        "name": "tip",
+        "title": "提示说明",
+        "children": []
+      },
+      {
+        "name": "file",
+        "title": "文件缩略图",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "preview",
+        "title": "点击文件",
+        "description": "点击文件列表中已上传的文件时的钩子"
+      },
+      {
+        "name": "remove",
+        "title": "移除文件",
+        "description": "文件列表移除文件时的钩子"
+      },
+      {
+        "name": "success",
+        "title": "上传成功",
+        "description": "文件上传成功时的钩子"
+      },
+      {
+        "name": "error",
+        "title": "上传失败",
+        "description": "文件上传失败时的钩子"
+      },
+      {
+        "name": "progress",
+        "title": "上传中",
+        "description": "文件上传时的钩子"
+      },
+      {
+        "name": "change",
+        "title": "状态改变",
+        "description": "文件状态改变时的钩子，添加文件、上传成功和上传失败时都会被触发"
+      },
+      {
+        "name": "exceed",
+        "title": "超出限制",
+        "description": "当超出限制时执行的钩子"
+      }
+    ]
+  },
+  "el-color-picker-panel": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "showAlpha": {
+        "title": "透明度",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否支持透明度选择",
+        "defaultValue": false
+      },
+      "colorFormat": {
+        "title": "颜色格式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "hsl",
+              "title": "HSL"
+            },
+            {
+              "name": "hsv",
+              "title": "HSV"
+            },
+            {
+              "name": "hex",
+              "title": "HEX"
+            },
+            {
+              "name": "rgb",
+              "title": "RGB"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "写入 v-model 的颜色格式",
+        "defaultValue": "hsl"
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "当绑定值变化时触发"
+      },
+      {
+        "name": "active-change",
+        "title": "面板值改变",
+        "description": "面板中当前显示的颜色发生改变时触发"
+      }
+    ]
+  },
+  "el-date-picker-panel": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "date",
+              "title": "日期"
+            },
+            {
+              "name": "datetime",
+              "title": "日期时间"
+            },
+            {
+              "name": "daterange",
+              "title": "日期范围"
+            },
+            {
+              "name": "datetimerange",
+              "title": "日期时间范围"
+            },
+            {
+              "name": "month",
+              "title": "月份"
+            },
+            {
+              "name": "year",
+              "title": "年份"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "面板类型",
+        "defaultValue": "date"
+      },
+      "format": {
+        "title": "显示格式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "显示在输入框中的格式",
+        "defaultValue": ""
+      },
+      "valueFormat": {
+        "title": "值格式",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值的格式",
+        "defaultValue": ""
+      }
+    },
+    "slots": [],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "用户确认选定的值时触发"
+      }
+    ]
+  },
+  "el-input-tag": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值 (数组)",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "max": {
+        "title": "最大标签数",
+        "settingType": "el-input-number",
+        "attributes": {
+          "min": 0
+        },
+        "description": "允许的最大标签数量",
+        "defaultValue": 0
+      },
+      "tagType": {
+        "title": "标签类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            {
+              "name": "primary",
+              "title": "主要"
+            },
+            {
+              "name": "success",
+              "title": "成功"
+            },
+            {
+              "name": "info",
+              "title": "信息"
+            },
+            {
+              "name": "warning",
+              "title": "警告"
+            },
+            {
+              "name": "danger",
+              "title": "危险"
+            }
+          ],
+          "props": {
+            "value": "name",
+            "label": "title"
+          }
+        },
+        "description": "标签类型",
+        "defaultValue": "primary"
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "输入框占位符",
+        "defaultValue": ""
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清空按钮",
+        "defaultValue": false
+      },
+      "draggable": {
+        "title": "可拖拽",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "标签是否可拖拽",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "prefix",
+        "title": "前缀",
+        "children": []
+      },
+      {
+        "name": "suffix",
+        "title": "后缀",
+        "children": []
+      },
+      {
+        "name": "tag",
+        "title": "自定义标签",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "绑定值变化时触发"
+      },
+      {
+        "name": "input",
+        "title": "输入",
+        "description": "输入框值变化时触发"
+      },
+      {
+        "name": "add-tag",
+        "title": "添加标签",
+        "description": "添加标签时触发"
+      },
+      {
+        "name": "remove-tag",
+        "title": "移除标签",
+        "description": "移除标签时触发"
+      }
+    ]
+  },
+  "el-mention": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "options": {
+        "title": "选项",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "object",
+          "buttonLabel": "配置选项",
+          "columnsDef": [
+            {
+              "prop": "label",
+              "label": "标签",
+              "type": "string"
+            },
+            {
+              "prop": "value",
+              "label": "值",
+              "type": "string"
+            }
+          ]
+        },
+        "description": "下拉选项数据",
+        "defaultValue": []
+      },
+      "prefix": {
+        "title": "触发字符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "触发提及的字符，默认为 '@'",
+        "defaultValue": "@"
+      },
+      "split": {
+        "title": "分隔符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "选项值与后续文本的分隔符，默认为 ' '",
+        "defaultValue": " "
+      },
+      "whole": {
+        "title": "整体删除",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否将提及作为一个整体删除",
+        "defaultValue": false
+      }
+    },
+    "slots": [
+      {
+        "name": "label",
+        "title": "自定义选项",
+        "children": []
+      },
+      {
+        "name": "loading",
+        "title": "加载中",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "search",
+        "title": "搜索",
+        "description": "输入触发字符后触发搜索"
+      },
+      {
+        "name": "select",
+        "title": "选择",
+        "description": "选中选项时触发"
+      }
+    ]
+  },
+  "el-select-v2": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "options": {
+        "title": "选项",
+        "settingType": "EmArrayEditor",
+        "attributes": {},
+        "description": "选项数据",
+        "defaultValue": [],
+        "dataType": [
+          "array"
+        ]
+      },
+      "props": {
+        "title": "配置选项",
+        "settingType": "EmObjectEditor",
+        "attributes": {
+          "config": [
+            {
+              "key": "value",
+              "label": "值字段 ",
+              "type": "string"
+            },
+            {
+              "key": "label",
+              "label": "标签字段",
+              "type": "string"
+            },
+            {
+              "key": "disabled",
+              "label": "禁用字段 ",
+              "type": "string"
+            },
+            {
+              "key": "options",
+              "label": "分组字段",
+              "type": "string"
+            }
+          ],
+          "buttonLabel": "配置Props"
+        },
+        "description": "配置选项",
+        "defaultValue": {}
+      },
+      "multiple": {
+        "title": "多选",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否多选",
+        "defaultValue": false
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清空按钮",
+        "defaultValue": false
+      },
+      "filterable": {
+        "title": "可搜索",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可搜索",
+        "defaultValue": false
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "占位符",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "选项插槽",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "选中值变化时触发"
+      },
+      {
+        "name": "visible-change",
+        "title": "下拉框显示",
+        "description": "下拉框出现/隐藏时触发"
+      }
+    ]
+  },
+  "el-transfer": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值 (数组)",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "data": {
+        "title": "数据源",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "object",
+          "buttonLabel": "配置数据",
+          "columnsDef": [
+            {
+              "prop": "key",
+              "label": "Key",
+              "type": "string"
+            },
+            {
+              "prop": "label",
+              "label": "Label",
+              "type": "string"
+            },
+            {
+              "prop": "disabled",
+              "label": "禁用",
+              "type": "boolean"
+            }
+          ]
+        },
+        "description": "Transfer 的数据源",
+        "defaultValue": []
+      },
+      "filterable": {
+        "title": "可搜索",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可搜索",
+        "defaultValue": false
+      },
+      "titles": {
+        "title": "标题",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "simple",
+          "buttonLabel": "配置标题"
+        },
+        "description": "自定义列表标题",
+        "defaultValue": []
+      },
+      "buttonTexts": {
+        "title": "按钮文案",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "simple",
+          "buttonLabel": "配置按钮"
+        },
+        "description": "自定义按钮文案",
+        "defaultValue": []
+      },
+      "props": {
+        "title": "数据别名",
+        "settingType": "EmObjectEditor",
+        "attributes": {
+          "config": [
+            {
+              "key": "key",
+              "label": "key 别名",
+              "type": "string"
+            },
+            {
+              "key": "label",
+              "label": "label 别名",
+              "type": "string"
+            },
+            {
+              "key": "disabled",
+              "label": "disabled 别名",
+              "type": "string"
+            }
+          ],
+          "buttonLabel": "配置别名"
+        },
+        "description": "数据源的字段别名",
+        "defaultValue": {}
+      }
+    },
+    "slots": [
+      {
+        "name": "left-footer",
+        "title": "左侧底部",
+        "children": []
+      },
+      {
+        "name": "right-footer",
+        "title": "右侧底部",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "右侧列表元素变化时触发"
+      },
+      {
+        "name": "left-check-change",
+        "title": "左侧勾选",
+        "description": "左侧列表元素被用户选中 / 取消选中时触发"
+      },
+      {
+        "name": "right-check-change",
+        "title": "右侧勾选",
+        "description": "右侧列表元素被用户选中 / 取消选中时触发"
+      }
+    ]
+  },
+  "el-tree-select": {
+    "attributes": {
+      "modelValue": {
+        "title": "绑定值",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "绑定值",
+        "attributeSettings": {
+          "type": "reference",
+          "isModelValue": true
+        },
+        "defaultValue": null,
+        "rules": [
+          {
+            "required": true,
+            "message": "绑定值不能为空",
+            "trigger": "change"
+          }
+        ]
+      },
+      "data": {
+        "title": "数据源",
+        "settingType": "EmArrayEditor",
+        "attributes": {
+          "mode": "object",
+          "buttonLabel": "配置数据",
+          "columnsDef": [
+            {
+              "prop": "label",
+              "label": "Label",
+              "type": "string"
+            },
+            {
+              "prop": "children",
+              "label": "子节点",
+              "type": "array",
+              "itemType": "object",
+              "itemConfig": [
+                {
+                  "prop": "label",
+                  "label": "Label",
+                  "type": "string"
+                },
+                {
+                  "prop": "children",
+                  "label": "子节点",
+                  "type": "array",
+                  "itemType": "object",
+                  "itemConfig": [
+                    {
+                      "prop": "label",
+                      "label": "Label"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "description": "展示数据",
+        "defaultValue": []
+      },
+      "multiple": {
+        "title": "多选",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否多选",
+        "defaultValue": false
+      },
+      "clearable": {
+        "title": "可清空",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示清空按钮",
+        "defaultValue": false
+      },
+      "showCheckbox": {
+        "title": "显示复选框",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "节点是否可被选择",
+        "defaultValue": false
+      },
+      "checkStrictly": {
+        "title": "父子不关联",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "在显示复选框的情况下，是否严格的遵循父子不互相关联的做法",
+        "defaultValue": false
+      },
+      "placeholder": {
+        "title": "占位符",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "占位符",
+        "defaultValue": ""
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "自定义内容",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "title": "值改变",
+        "description": "选中值变化时触发"
+      },
+      {
+        "name": "node-click",
+        "title": "节点点击",
+        "description": "节点被点击时触发"
+      }
+    ]
+  }
+}

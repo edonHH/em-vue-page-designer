@@ -1,0 +1,155 @@
+[
+  {
+    "emTitle": "提示",
+    "canvasComponent": "el-alert",
+    "vueComponent": "el-alert",
+    "panelComponent": "el-alert",
+    "emKey": "elAlert",
+    "libraryName": "el-alert",
+    "attributes": {
+      "title": "成功提示的文案",
+      "type": "success",
+      "closable": true,
+      "show-icon": true
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "描述",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "对话框",
+    "canvasComponent": "EmPageElDialog",
+    "vueComponent": "el-dialog",
+    "panelComponent": "el-dialog",
+    "emKey": "elDialog",
+    "libraryName": "el-dialog",
+    "attributes": {
+      "model-value": false,
+      "title": "Tips",
+      "width": "30%",
+      "draggable": false,
+      "center": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      },
+      {
+        "name": "header",
+        "title": "标题区",
+        "children": []
+      },
+      {
+        "name": "footer",
+        "title": "底部区",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "抽屉",
+    "canvasComponent": "EmPageElDrawer",
+    "vueComponent": "el-drawer",
+    "panelComponent": "el-drawer",
+    "emKey": "elDrawer",
+    "libraryName": "el-drawer",
+    "attributes": {
+      "model-value": false,
+      "title": "I am the title",
+      "direction": "rtl",
+      "size": "30%"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      },
+      {
+        "name": "header",
+        "title": "标题区",
+        "children": []
+      },
+      {
+        "name": "footer",
+        "title": "底部区",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "气泡确认框",
+    "canvasComponent": "el-popconfirm",
+    "vueComponent": "el-popconfirm",
+    "panelComponent": "el-popconfirm",
+    "emKey": "elPopconfirm",
+    "libraryName": "el-popconfirm",
+    "attributes": {
+      "title": "Are you sure to delete this?"
+    },
+    "slots": [
+      {
+        "name": "reference",
+        "title": "触发源",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "气泡卡片",
+    "canvasComponent": "el-popover",
+    "vueComponent": "el-popover",
+    "panelComponent": "el-popover",
+    "emKey": "elPopover",
+    "libraryName": "el-popover",
+    "attributes": {
+      "placement": "top-start",
+      "title": "Title",
+      "width": 200,
+      "trigger": "hover",
+      "content": "this is content, this is content, this is content"
+    },
+    "slots": [
+      {
+        "name": "reference",
+        "title": "触发源",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "文字提示",
+    "canvasComponent": "el-tooltip",
+    "vueComponent": "el-tooltip",
+    "panelComponent": "el-tooltip",
+    "emKey": "elTooltip",
+    "libraryName": "el-tooltip",
+    "attributes": {
+      "content": "Top Center prompts info",
+      "placement": "top"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "触发源",
+        "children": []
+      },
+      {
+        "name": "content",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  }
+]

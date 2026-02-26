@@ -1,0 +1,430 @@
+[
+  {
+    "emTitle": "固钉",
+    "canvasComponent": "el-affix",
+    "vueComponent": "el-affix",
+    "panelComponent": "el-affix",
+    "emKey": "elAffix",
+    "libraryName": "el-affix",
+    "attributes": {
+      "offset": 0,
+      "position": "top",
+      "z-index": 100
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "锚点",
+    "canvasComponent": "el-anchor",
+    "vueComponent": "el-anchor",
+    "panelComponent": "el-anchor",
+    "emKey": "elAnchor",
+    "libraryName": "el-anchor",
+    "attributes": {
+      "offset": 0,
+      "bound": 15,
+      "duration": 300,
+      "marker": true,
+      "type": "default",
+      "direction": "vertical",
+      "loop": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "锚点链接",
+        "children": [],
+         "designStyle": {
+          "min-height": "50px"
+        }
+
+      }
+    ]
+  },
+  {
+    "emTitle": "锚点链接",
+    "canvasComponent": "el-anchor-link",
+    "vueComponent": "el-anchor-link",
+    "panelComponent": "el-anchor-link",
+    "emKey": "elAnchorLink",
+    "libraryName": "el-anchor-link",
+    "parentLimit": [
+      "el-anchor",
+      "el-anchor-link"
+    ],
+    "attributes": {
+      "href": "#part1",
+      "title": "Part 1"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "子链接",
+        "children": []
+      },
+      {
+        "name": "sub-link",
+        "title": "子链接插槽",
+        "children": [],
+        "canDrag": [
+          "elAnchorLink"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "回到顶部",
+    "canvasComponent": "el-backtop",
+    "vueComponent": "el-backtop",
+    "panelComponent": "el-backtop",
+    "emKey": "elBacktop",
+    "libraryName": "el-backtop",
+    "attributes": {
+      "visibility-height": 200,
+      "right": 40,
+      "bottom": 40
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "面包屑",
+    "canvasComponent": "el-breadcrumb",
+    "vueComponent": "el-breadcrumb",
+    "panelComponent": "el-breadcrumb",
+    "emKey": "elBreadcrumb",
+    "libraryName": "el-breadcrumb",
+    "attributes": {
+      "separator": "/",
+      "separator-icon": ""
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "面包屑项",
+        "children": [],
+         "designStyle": {
+          "min-height": "50px"
+        },
+        "canDrag": [
+          "elBreadcrumbItem"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "面包屑项",
+    "canvasComponent": "el-breadcrumb-item",
+    "vueComponent": "el-breadcrumb-item",
+    "panelComponent": "el-breadcrumb-item",
+    "emKey": "elBreadcrumbItem",
+    "libraryName": "el-breadcrumb-item",
+    "parentLimit": [
+      "el-breadcrumb"
+    ],
+    "attributes": {
+      "to": {}
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+       
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "页头",
+    "canvasComponent": "el-page-header",
+    "vueComponent": "el-page-header",
+    "panelComponent": "el-page-header",
+    "emKey": "elPageHeader",
+    "libraryName": "el-page-header",
+    "attributes": {
+      "content": "详情页面",
+      "title": "返回",
+      "icon": "Back"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      },
+      {
+        "name": "content",
+        "title": "内容插槽",
+        "children": []
+      },
+      {
+        "name": "breadcrumb",
+        "title": "面包屑插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "下拉菜单",
+    "canvasComponent": "el-dropdown",
+    "vueComponent": "el-dropdown",
+    "panelComponent": "el-dropdown",
+    "emKey": "elDropdown",
+    "libraryName": "el-dropdown",
+    "attributes": {
+      "trigger": "hover",
+      "placement": "bottom"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "触发元素",
+        "children": []
+      },
+      {
+        "name": "dropdown",
+        "title": "下拉菜单",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "下拉菜单容器",
+    "canvasComponent": "el-dropdown-menu",
+    "vueComponent": "el-dropdown-menu",
+    "panelComponent": "el-dropdown-menu",
+    "emKey": "elDropdownMenu",
+    "libraryName": "el-dropdown-menu",
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "菜单项",
+        "children": [],
+        "canDrag": [
+          "elDropdownItem"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "下拉菜单项",
+    "canvasComponent": "el-dropdown-item",
+    "vueComponent": "el-dropdown-item",
+    "panelComponent": "el-dropdown-item",
+    "emKey": "elDropdownItem",
+    "libraryName": "el-dropdown-item",
+    "attributes": {
+      "disabled": false,
+      "divided": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "步骤条",
+    "canvasComponent": "el-steps",
+    "vueComponent": "el-steps",
+    "panelComponent": "el-steps",
+    "emKey": "elSteps",
+    "libraryName": "el-steps",
+    "attributes": {
+      "active": 0,
+      "finish-status": "success",
+      "simple": false,
+      "align-center": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "步骤项",
+        "children": [],
+        "canDrag": [
+          "elStep"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "步骤",
+    "canvasComponent": "el-step",
+    "vueComponent": "el-step",
+    "panelComponent": "el-step",
+    "emKey": "elStep",
+    "libraryName": "el-step",
+    "attributes": {
+      "title": "步骤 1",
+      "description": "",
+      "status": ""
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      },
+      {
+        "name": "title",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "description",
+        "title": "描述插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "标签页",
+    "canvasComponent": "el-tabs",
+    "vueComponent": "el-tabs",
+    "panelComponent": "el-tabs",
+    "emKey": "elTabs",
+    "libraryName": "el-tabs",
+    "attributes": {
+      "model-value": "first",
+      "type": "card",
+      "tab-position": "top"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "标签页面",
+        "children": [],
+        "canDrag": [
+          "elTabPane"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "标签页项",
+    "canvasComponent": "el-tab-pane",
+    "vueComponent": "el-tab-pane",
+    "panelComponent": "el-tab-pane",
+    "emKey": "elTabPane",
+    "libraryName": "el-tab-pane",
+    "attributes": {
+      "label": "Tab 1",
+      "name": "first",
+      "disabled": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "菜单",
+    "canvasComponent": "el-menu",
+    "vueComponent": "el-menu",
+    "panelComponent": "el-menu",
+    "emKey": "elMenu",
+    "libraryName": "el-menu",
+    "attributes": {
+      "mode": "vertical",
+      "default-active": "1",
+      "collapse": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "菜单项",
+        "children": [],
+        "canDrag": [
+          "elMenuItem",
+          "elSubMenu",
+          "elMenuItemGroup"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "子菜单",
+    "canvasComponent": "el-sub-menu",
+    "vueComponent": "el-sub-menu",
+    "panelComponent": "el-sub-menu",
+    "emKey": "elSubMenu",
+    "libraryName": "el-sub-menu",
+    "attributes": {
+      "index": "1"
+    },
+    "slots": [
+      {
+        "name": "title",
+        "title": "标题插槽",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "子菜单项",
+        "children": [],
+        "canDrag": [
+          "elMenuItem",
+          "elSubMenu",
+          "elMenuItemGroup"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "菜单项",
+    "canvasComponent": "el-menu-item",
+    "vueComponent": "el-menu-item",
+    "panelComponent": "el-menu-item",
+    "emKey": "elMenuItem",
+    "libraryName": "el-menu-item",
+    "attributes": {
+      "index": "1-1",
+      "disabled": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "菜单项组",
+    "canvasComponent": "el-menu-item-group",
+    "vueComponent": "el-menu-item-group",
+    "panelComponent": "el-menu-item-group",
+    "emKey": "elMenuItemGroup",
+    "libraryName": "el-menu-item-group",
+    "attributes": {
+      "title": "分组标题"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "菜单项",
+        "children": [],
+        "canDrag": [
+          "elMenuItem"
+        ]
+      }
+    ]
+  }
+]

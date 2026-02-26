@@ -1,0 +1,620 @@
+{
+  "el-alert": {
+    "attributes": {
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "标题",
+        "defaultValue": ""
+      },
+      "type": {
+        "title": "类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "success", "title": "成功" },
+            { "name": "warning", "title": "警告" },
+            { "name": "info", "title": "信息" },
+            { "name": "error", "title": "错误" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "主题",
+        "defaultValue": "info"
+      },
+      "description": {
+        "title": "辅助性文字",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "辅助性文字",
+        "defaultValue": ""
+      },
+      "closable": {
+        "title": "可关闭",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可关闭",
+        "defaultValue": true
+      },
+      "center": {
+        "title": "文字居中",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "文字是否居中",
+        "defaultValue": false
+      },
+      "close-text": {
+        "title": "关闭按钮自定义文本",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "关闭按钮自定义文本",
+        "defaultValue": ""
+      },
+      "show-icon": {
+        "title": "显示图标",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示图标",
+        "defaultValue": false
+      },
+      "effect": {
+        "title": "主题",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "light", "title": "浅色" },
+            { "name": "dark", "title": "深色" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "选择提供的主题",
+        "defaultValue": "light"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  "el-dialog": {
+    "attributes": {
+      "model-value": {
+        "title": "是否显示",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示 Dialog",
+        "defaultValue": false
+      },
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Dialog 的标题",
+        "defaultValue": ""
+      },
+      "width": {
+        "title": "宽度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Dialog 的宽度",
+        "defaultValue": "50%"
+      },
+      "fullscreen": {
+        "title": "全屏",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否为全屏 Dialog",
+        "defaultValue": false
+      },
+      "top": {
+        "title": "顶部距离",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Dialog CSS 中的 margin-top 值",
+        "defaultValue": "15vh"
+      },
+      "modal": {
+        "title": "遮罩层",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否需要遮罩层",
+        "defaultValue": true
+      },
+      "append-to-body": {
+        "title": "插入Body",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "Dialog 自身是否插入至 body 元素上",
+        "defaultValue": false
+      },
+      "lock-scroll": {
+        "title": "锁定滚动",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否在 Dialog 出现时将 body 滚动锁定",
+        "defaultValue": true
+      },
+      "open-delay": {
+        "title": "打开延时",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "Dialog 打开的延时时间，单位毫秒",
+        "defaultValue": 0
+      },
+      "close-delay": {
+        "title": "关闭延时",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "Dialog 关闭的延时时间，单位毫秒",
+        "defaultValue": 0
+      },
+      "close-on-click-modal": {
+        "title": "点击遮罩关闭",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可以通过点击 modal 关闭 Dialog",
+        "defaultValue": true
+      },
+      "close-on-press-escape": {
+        "title": "ESC关闭",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可以通过按下 ESC 关闭 Dialog",
+        "defaultValue": true
+      },
+      "show-close": {
+        "title": "显示关闭按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示关闭按钮",
+        "defaultValue": true
+      },
+      "draggable": {
+        "title": "可拖拽",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "为 Dialog 启用可拖拽功能",
+        "defaultValue": false
+      },
+      "center": {
+        "title": "居中布局",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否对头部和底部采用居中布局",
+        "defaultValue": false
+      },
+      "align-center": {
+        "title": "垂直居中",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否水平垂直对齐对话框",
+        "defaultValue": false
+      },
+      "destroy-on-close": {
+        "title": "关闭销毁",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "当关闭 Dialog 时，销毁其中的元素",
+        "defaultValue": false
+      },
+      "modal-class": {
+        "title": "遮罩层类名",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "遮罩层的自定义类名",
+        "defaultValue": ""
+      },
+      "z-index": {
+        "title": "层级",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "Dialog 的 z-index",
+        "defaultValue": null
+      },
+      "header-aria-level": {
+        "title": "标题ARIA等级",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "header 的 aria-level 属性",
+        "defaultValue": "2"
+      }
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "Dialog 的内容",
+        "children": []
+      },
+      {
+        "name": "header",
+        "title": "Dialog 标题区的内容",
+        "children": []
+      },
+      {
+        "name": "footer",
+        "title": "Dialog 按钮操作区的内容",
+        "children": []
+      }
+    ],
+    "events": [
+      {
+        "name": "open",
+        "title": "打开回调",
+        "description": "Dialog 打开的回调"
+      },
+      {
+        "name": "opened",
+        "title": "打开动画结束回调",
+        "description": "Dialog 打开动画结束时的回调"
+      },
+      {
+        "name": "close",
+        "title": "关闭回调",
+        "description": "Dialog 关闭的回调"
+      },
+      {
+        "name": "closed",
+        "title": "关闭动画结束回调",
+        "description": "Dialog 关闭动画结束时的回调"
+      },
+      {
+        "name": "open-auto-focus",
+        "title": "打开自动聚焦",
+        "description": "输入焦点聚焦在 Dialog 内容时的回调"
+      },
+      {
+        "name": "close-auto-focus",
+        "title": "关闭自动聚焦",
+        "description": "输入焦点从 Dialog 内容移开时的回调"
+      }
+    ]
+  },
+  "el-drawer": {
+    "attributes": {
+      "model-value": {
+        "title": "是否显示",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示 Drawer",
+        "defaultValue": false
+      },
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Drawer 的标题",
+        "defaultValue": ""
+      },
+      "size": {
+        "title": "尺寸",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "Drawer 窗体的大小, 当使用 number 类型时, 单位为像素; 当使用 string 类型时, 请传入 'x%', 否则便会以像素为单位",
+        "defaultValue": "30%"
+      },
+      "direction": {
+        "title": "方向",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "rtl", "title": "从右往左" },
+            { "name": "ltr", "title": "从左往右" },
+            { "name": "ttb", "title": "从上往下" },
+            { "name": "btt", "title": "从下往上" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "Drawer 打开的方向",
+        "defaultValue": "rtl"
+      },
+      "modal": {
+        "title": "遮罩层",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否需要遮罩层",
+        "defaultValue": true
+      },
+      "append-to-body": {
+        "title": "插入Body",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "Drawer 自身是否插入至 body 元素上",
+        "defaultValue": false
+      },
+      "lock-scroll": {
+        "title": "锁定滚动",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否在 Drawer 出现时将 body 滚动锁定",
+        "defaultValue": true
+      },
+      "close-on-click-modal": {
+        "title": "点击遮罩关闭",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可以通过点击 modal 关闭 Drawer",
+        "defaultValue": true
+      },
+      "close-on-press-escape": {
+        "title": "ESC关闭",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否可以通过按下 ESC 关闭 Drawer",
+        "defaultValue": true
+      },
+      "show-close": {
+        "title": "显示关闭按钮",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示关闭按钮",
+        "defaultValue": true
+      }
+    }
+  },
+  "el-popconfirm": {
+    "attributes": {
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "标题",
+        "defaultValue": ""
+      },
+      "confirm-button-text": {
+        "title": "确认按钮文字",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "确认按钮文字",
+        "defaultValue": ""
+      },
+      "cancel-button-text": {
+        "title": "取消按钮文字",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "取消按钮文字",
+        "defaultValue": ""
+      },
+      "confirm-button-type": {
+        "title": "确认按钮类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "primary", "title": "主要" },
+            { "name": "success", "title": "成功" },
+            { "name": "warning", "title": "警告" },
+            { "name": "danger", "title": "危险" },
+            { "name": "info", "title": "信息" },
+            { "name": "text", "title": "文本" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "确认按钮类型",
+        "defaultValue": "primary"
+      },
+      "cancel-button-type": {
+        "title": "取消按钮类型",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "primary", "title": "主要" },
+            { "name": "success", "title": "成功" },
+            { "name": "warning", "title": "警告" },
+            { "name": "danger", "title": "危险" },
+            { "name": "info", "title": "信息" },
+            { "name": "text", "title": "文本" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "取消按钮类型",
+        "defaultValue": "text"
+      },
+      "icon": {
+        "title": "图标",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "图标",
+        "defaultValue": ""
+      },
+      "icon-color": {
+        "title": "图标颜色",
+        "settingType": "el-color-picker",
+        "attributes": {},
+        "description": "Icon 颜色",
+        "defaultValue": "#f90"
+      },
+      "hide-icon": {
+        "title": "隐藏图标",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否隐藏 Icon",
+        "defaultValue": false
+      },
+      "hide-after": {
+        "title": "延迟隐藏",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "延迟隐藏，单位毫秒",
+        "defaultValue": 200
+      },
+      "width": {
+        "title": "宽度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "弹框宽度",
+        "defaultValue": 150
+      }
+    }
+  },
+  "el-popover": {
+    "attributes": {
+      "trigger": {
+        "title": "触发方式",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "click", "title": "点击" },
+            { "name": "focus", "title": "聚焦" },
+            { "name": "hover", "title": "悬停" },
+            { "name": "contextmenu", "title": "右键" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "触发方式",
+        "defaultValue": "click"
+      },
+      "title": {
+        "title": "标题",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "标题",
+        "defaultValue": ""
+      },
+      "content": {
+        "title": "内容",
+        "settingType": "el-input",
+        "attributes": {
+          "type": "textarea"
+        },
+        "description": "显示的内容",
+        "defaultValue": ""
+      },
+      "width": {
+        "title": "宽度",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "宽度",
+        "defaultValue": 150
+      },
+      "placement": {
+        "title": "位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "top", "title": "上" },
+            { "name": "top-start", "title": "上左" },
+            { "name": "top-end", "title": "上右" },
+            { "name": "bottom", "title": "下" },
+            { "name": "bottom-start", "title": "下左" },
+            { "name": "bottom-end", "title": "下右" },
+            { "name": "left", "title": "左" },
+            { "name": "left-start", "title": "左上" },
+            { "name": "left-end", "title": "左下" },
+            { "name": "right", "title": "右" },
+            { "name": "right-start", "title": "右上" },
+            { "name": "right-end", "title": "右下" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "出现位置",
+        "defaultValue": "bottom"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "Popover 是否可用",
+        "defaultValue": false
+      },
+      "visible": {
+        "title": "显示状态",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "状态是否可见",
+        "defaultValue": null
+      },
+      "offset": {
+        "title": "偏移量",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "出现位置的偏移量",
+        "defaultValue": 0
+      },
+      "show-arrow": {
+        "title": "显示箭头",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示 Tooltip 箭头",
+        "defaultValue": true
+      }
+    }
+  },
+  "el-tooltip": {
+    "attributes": {
+      "content": {
+        "title": "内容",
+        "settingType": "el-input",
+        "attributes": {},
+        "description": "显示的内容",
+        "defaultValue": ""
+      },
+      "placement": {
+        "title": "位置",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "top", "title": "上" },
+            { "name": "top-start", "title": "上左" },
+            { "name": "top-end", "title": "上右" },
+            { "name": "bottom", "title": "下" },
+            { "name": "bottom-start", "title": "下左" },
+            { "name": "bottom-end", "title": "下右" },
+            { "name": "left", "title": "左" },
+            { "name": "left-start", "title": "左上" },
+            { "name": "left-end", "title": "左下" },
+            { "name": "right", "title": "右" },
+            { "name": "right-start", "title": "右上" },
+            { "name": "right-end", "title": "右下" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "Tooltip 的出现位置",
+        "defaultValue": "bottom"
+      },
+      "disabled": {
+        "title": "禁用",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "Tooltip 是否可用",
+        "defaultValue": false
+      },
+      "offset": {
+        "title": "偏移量",
+        "settingType": "el-input-number",
+        "attributes": {},
+        "description": "出现位置的偏移量",
+        "defaultValue": 0
+      },
+      "show-arrow": {
+        "title": "显示箭头",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "是否显示 Tooltip 箭头",
+        "defaultValue": true
+      },
+      "effect": {
+        "title": "主题",
+        "settingType": "el-select",
+        "attributes": {
+          "options": [
+            { "name": "light", "title": "浅色" },
+            { "name": "dark", "title": "深色" }
+          ],
+          "props": { "value": "name", "label": "title" }
+        },
+        "description": "默认提供的主题",
+        "defaultValue": "dark"
+      },
+      "visible": {
+        "title": "显示状态",
+        "settingType": "el-switch",
+        "attributes": {},
+        "description": "状态是否可见",
+        "defaultValue": null
+      }
+    }
+  }
+}

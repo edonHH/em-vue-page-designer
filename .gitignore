@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.trae/
+docs/.vitepress/
+packages/docs/.vitepress/cache/

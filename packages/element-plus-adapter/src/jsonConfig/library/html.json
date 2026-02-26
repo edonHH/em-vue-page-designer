@@ -1,0 +1,47 @@
+[
+  {
+    "emTitle": "纯文本",
+    "canvasComponent": "EmPageText",
+    "vueComponent": "span",
+    "panelComponent": "text",
+    "noTag": true,
+    "hideStyleConfig": true,
+    "emKey": "text",
+    "libraryName": "text",
+    "important": {
+      "text": "测试"
+    }
+  },
+  {
+    "emTitle": "div",
+    "canvasComponent": "div",
+    "vueComponent": "div",
+    "panelComponent": "div",
+    "emKey": "div",
+    "libraryName": "div",
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "h1",
+    "canvasComponent": "h1",
+    "vueComponent": "h1",
+    "panelComponent": "h1",
+    "emKey": "h1",
+    "libraryName": "h1",
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  }
+]

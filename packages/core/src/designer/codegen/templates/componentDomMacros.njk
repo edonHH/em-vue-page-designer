@@ -1,0 +1,71 @@
+{% macro getBaseComponentDom(component) %}
+{% if component.noTag %}
+  {% if component.important and component.important.text %}
+    {{component.important.text}}
+  {% endif %}
+{% else %}
+<{{ component.vueComponent }}
+  ref="{{ component.emKey }}"
+  {% if component.styles and component.styles.className %}class="{{ component.styles.className }}"{% endif %}
+
+  {% if component.events %}
+  {% for evtName, evt in component.events %}
+  {% if evt.selectMethod %}
+  @{{ evtName }}="{{ evt.selectMethod }}{% if evt.params and evt.params.length > 0 %}({{ evt.params | join(', ') }}){% endif %}"
+  {% else %}
+  @{{ evtName }}="{{ component.emKey }}On{{ evtName | capitalize }}"
+  {% endif %}
+  {% endfor %}
+  {% endif %}
+  {% if component.directives %}
+  {% for dirName, dir in component.directives %}
+  {% if dir and dir.expression %}
+  {{ dirName }}="{{ dir.expression }}"
+  {% endif %}
+  {% endfor %}
+  {% endif %}
+  {% for key, val in component.attributes %}
+  {% set settings = component.attributeSettings[key] if component.attributeSettings else null %}
+  {% if settings and settings.isModelValue and (settings.type === 'new' or settings.type === 'reference') %}
+    {% if key === 'modelValue' %}
+      v-model
+    {% else %}
+      v-model:{{ key }}
+    {% endif %}
+    ="{% if settings.type === 'new' %}{{ component.emKey }}{{ key | capitalize }}{% else %}{{ val }}{% endif %}"
+  {% elif settings and settings.type === 'new' %}
+  :{{ key }}="{{ component.emKey }}{{ key | capitalize }}"
+  {% elif settings and settings.type === 'reference' %}
+  :{{ key }}="{{ val }}"
+  {% else %}
+  {% if val is string %}
+  {{ key }}="{{ val }}"
+  {% else %}
+  :{{ key }}='{{ val | toJson | safe }}'
+  {% endif %}
+  {% endif %}
+  {% endfor %}
+>
+  {% if component.important and component.important.text %}
+    {{component.important.text}}
+  {% endif %}
+  {% for slot in component.slots %}
+    {% if slot.name != "default" or slot.hasSlotProps %}
+      <template v-slot:{{ slot.name }}="slotProps">
+        {% for slotComponent in slot.children %}
+          {{ getComponentDom(slotComponent) }}
+        {% endfor %}
+      </template>
+    {% else %}
+      {% for slotComponent in slot.children %}
+        {{ getComponentDom(slotComponent) }}
+      {% endfor %}
+    {% endif %}
+  {% endfor %}
+</{{ component.vueComponent }}>
+{% endif %}
+{% endmacro %}
+
+{% macro getComponentDom(component) %}
+  {{ getBaseComponentDom(component) }}
+{% endmacro %}

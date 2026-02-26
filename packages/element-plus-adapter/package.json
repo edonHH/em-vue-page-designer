@@ -1,0 +1,16 @@
+{
+  "name": "@em-designer/element-plus-adapter",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "peerDependencies": {
+    "element-plus": "^2.9.0",
+    "vue": "^3.4.0",
+    "@element-plus/icons-vue": "^2.3.0",
+    "em-vue-page-designer": "*"
+  }
+}

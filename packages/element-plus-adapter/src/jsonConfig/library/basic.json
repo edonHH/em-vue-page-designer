@@ -1,0 +1,1150 @@
+[
+  {
+    "emTitle": "按钮",
+    "canvasComponent": "el-button",
+    "vueComponent": "el-button",
+    "panelComponent": "el-button",
+    "emKey": "elButton",
+    "libraryName": "el-button",
+    "attributes": {
+      "type": "primary",
+      "size": "default",
+      "plain": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "按钮文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "按钮"
+            }
+          }
+        ]
+      }
+    ],
+    "events": {}
+  },
+  {
+    "emTitle": "按钮组",
+    "canvasComponent": "el-button-group",
+    "vueComponent": "el-button-group",
+    "panelComponent": "el-button-group",
+    "emKey": "elButtonGroup",
+    "libraryName": "el-button-group",
+    "attributes": {
+      "type": "primary",
+      "size": "default"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "按钮",
+            "canvasComponent": "el-button",
+            "vueComponent": "el-button",
+            "panelComponent": "el-button",
+            "emKey": "elButton",
+            "libraryName": "el-button",
+            "attributes": {
+              "type": "primary",
+              "size": "default"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "按钮文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "按钮1"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "按钮",
+            "canvasComponent": "el-button",
+            "vueComponent": "el-button",
+            "panelComponent": "el-button",
+            "emKey": "elButton",
+            "libraryName": "el-button",
+            "attributes": {
+              "type": "primary",
+              "size": "default"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "按钮文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "按钮2"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canDrag": [
+          "el-button"
+        ]
+      }
+    ],
+    "events": {}
+  },
+  {
+    "emTitle": "布局容器",
+    "canvasComponent": "el-container",
+    "vueComponent": "el-container",
+    "panelComponent": "el-container",
+    "emKey": "elContainer",
+    "libraryName": "el-container",
+    "attributes": {
+      "direction": "vertical"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "300px"
+        },
+        "children": [
+          {
+            "emTitle": "顶栏",
+            "canvasComponent": "el-header",
+            "vueComponent": "el-header",
+            "panelComponent": "el-header",
+            "emKey": "elHeader",
+            "libraryName": "el-header",
+            "attributes": {
+              "height": "60px"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": []
+              }
+            ]
+          },
+          {
+            "emTitle": "主要区域",
+            "canvasComponent": "el-main",
+            "vueComponent": "el-main",
+            "panelComponent": "el-main",
+            "emKey": "elMain",
+            "libraryName": "el-main",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": []
+              }
+            ]
+          },
+          {
+            "emTitle": "底栏",
+            "canvasComponent": "el-footer",
+            "vueComponent": "el-footer",
+            "panelComponent": "el-footer",
+            "emKey": "elFooter",
+            "libraryName": "el-footer",
+            "attributes": {
+              "height": "60px"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "顶栏",
+    "canvasComponent": "el-header",
+    "vueComponent": "el-header",
+    "panelComponent": "el-header",
+    "emKey": "elHeader",
+    "libraryName": "el-header",
+    "attributes": {
+      "height": "60px"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "顶栏内容"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "侧边栏",
+    "canvasComponent": "el-aside",
+    "vueComponent": "el-aside",
+    "panelComponent": "el-aside",
+    "emKey": "elAside",
+    "libraryName": "el-aside",
+    "attributes": {
+      "width": "200px"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "侧边栏内容"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "主要区域",
+    "canvasComponent": "el-main",
+    "vueComponent": "el-main",
+    "panelComponent": "el-main",
+    "emKey": "elMain",
+    "libraryName": "el-main",
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "主要区域内容"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "底栏",
+    "canvasComponent": "el-footer",
+    "vueComponent": "el-footer",
+    "panelComponent": "el-footer",
+    "emKey": "elFooter",
+    "libraryName": "el-footer",
+    "attributes": {
+      "height": "60px"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "底栏内容"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "图标",
+    "canvasComponent": "EmIcon",
+    "vueComponent": "EmIcon",
+    "panelComponent": "el-icon",
+    "emKey": "elIcon",
+    "libraryName": "el-icon",
+    "attributes": {
+      "size": 20,
+      "color": "#409eff",
+      "icon": "Edit"
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "行",
+    "canvasComponent": "el-row",
+    "vueComponent": "el-row",
+    "panelComponent": "el-row",
+    "emKey": "elRow",
+    "libraryName": "el-row",
+    "attributes": {
+      "gutter": 10,
+      "justify": "start",
+      "align": "top"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "50px"
+        },
+        "children": [
+          {
+            "emTitle": "列",
+            "canvasComponent": "el-col",
+            "vueComponent": "el-col",
+            "panelComponent": "el-col",
+            "emKey": "elCol",
+            "libraryName": "el-col",
+            "attributes": {
+              "span": 12
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "designStyle": {
+                  "min-height": "50px"
+                },
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "列1"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "列",
+            "canvasComponent": "el-col",
+            "vueComponent": "el-col",
+            "panelComponent": "el-col",
+            "emKey": "elCol",
+            "libraryName": "el-col",
+            "attributes": {
+              "span": 12
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "designStyle": {
+                  "min-height": "50px"
+                },
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "列2"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "列",
+    "canvasComponent": "el-col",
+    "vueComponent": "el-col",
+    "panelComponent": "el-col",
+    "emKey": "elCol",
+    "libraryName": "el-col",
+    "attributes": {
+      "span": 12
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "50px"
+        },
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "列内容"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "链接",
+    "canvasComponent": "el-link",
+    "vueComponent": "el-link",
+    "panelComponent": "el-link",
+    "emKey": "elLink",
+    "libraryName": "el-link",
+    "attributes": {
+      "type": "primary",
+      "underline": true
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "链接文字"
+            }
+          }
+        ]
+      }
+    ],
+    "events": {}
+  },
+  {
+    "emTitle": "文本",
+    "canvasComponent": "el-text",
+    "vueComponent": "el-text",
+    "panelComponent": "el-text",
+    "emKey": "elText",
+    "libraryName": "el-text",
+    "attributes": {
+      "type": "primary",
+      "size": "default"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "文本内容"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "滚动条",
+    "canvasComponent": "el-scrollbar",
+    "vueComponent": "el-scrollbar",
+    "panelComponent": "el-scrollbar",
+    "emKey": "elScrollbar",
+    "libraryName": "el-scrollbar",
+    "attributes": {
+      "height": "200px"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项1"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项2"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项3"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项4"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项5"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项6"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项7"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项8"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项9"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项10"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项11"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "div",
+            "canvasComponent": "div",
+            "vueComponent": "div",
+            "panelComponent": "div",
+            "emKey": "div",
+            "libraryName": "div",
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "滚动条内容项12"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "间距",
+    "canvasComponent": "el-space",
+    "vueComponent": "el-space",
+    "panelComponent": "el-space",
+    "emKey": "elSpace",
+    "libraryName": "el-space",
+    "attributes": {
+      "direction": "horizontal",
+      "size": "small"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "按钮",
+            "canvasComponent": "el-button",
+            "vueComponent": "el-button",
+            "panelComponent": "el-button",
+            "emKey": "elButton",
+            "libraryName": "el-button",
+            "attributes": {
+              "type": "primary",
+              "size": "default"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "按钮文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "按钮1"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "按钮",
+            "canvasComponent": "el-button",
+            "vueComponent": "el-button",
+            "panelComponent": "el-button",
+            "emKey": "elButton",
+            "libraryName": "el-button",
+            "attributes": {
+              "type": "success",
+              "size": "default"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "按钮文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "按钮2"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "按钮",
+            "canvasComponent": "el-button",
+            "vueComponent": "el-button",
+            "panelComponent": "el-button",
+            "emKey": "elButton",
+            "libraryName": "el-button",
+            "attributes": {
+              "type": "warning",
+              "size": "default"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "按钮文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "按钮3"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "分割面板",
+    "canvasComponent": "el-splitter",
+    "vueComponent": "el-splitter",
+    "panelComponent": "el-splitter",
+    "emKey": "elSplitterContainer",
+    "libraryName": "el-splitter",
+    "attributes": {
+      "layout": "horizontal"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "分割面板项",
+            "canvasComponent": "el-splitter-panel",
+            "vueComponent": "el-splitter-panel",
+            "panelComponent": "el-splitter-panel",
+            "emKey": "elSplitterPanel",
+            "libraryName": "el-splitter-panel",
+            "parentLimit": [
+              "el-splitter"
+            ],
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "左侧面板"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "emTitle": "分割面板项",
+            "canvasComponent": "el-splitter-panel",
+            "vueComponent": "el-splitter-panel",
+            "panelComponent": "el-splitter-panel",
+            "emKey": "elSplitterPanel",
+            "libraryName": "el-splitter-panel",
+            "parentLimit": [
+              "el-splitter"
+            ],
+            "attributes": {},
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": [
+                  {
+                    "emTitle": "纯文本",
+                    "canvasComponent": "EmPageText",
+                    "vueComponent": "span",
+                    "panelComponent": "text",
+                    "noTag": true,
+                    "hideStyleConfig": true,
+                    "emKey": "text",
+                    "libraryName": "text",
+                    "important": {
+                      "text": "右侧面板"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canDrag": [
+          "elSplitterPanel"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "分割面板项",
+    "canvasComponent": "el-splitter-panel",
+    "vueComponent": "el-splitter-panel",
+    "panelComponent": "el-splitter-panel",
+    "emKey": "elSplitterPanel",
+    "libraryName": "el-splitter-panel",
+    "parentLimit": [
+      "el-splitter"
+    ],
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [
+          {
+            "emTitle": "纯文本",
+            "canvasComponent": "EmPageText",
+            "vueComponent": "span",
+            "panelComponent": "text",
+            "noTag": true,
+            "hideStyleConfig": true,
+            "emKey": "text",
+            "libraryName": "text",
+            "important": {
+              "text": "面板内容"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

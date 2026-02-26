@@ -1,0 +1,460 @@
+[
+  {
+    "emTitle": "自动补全",
+    "canvasComponent": "el-autocomplete",
+    "vueComponent": "el-autocomplete",
+    "panelComponent": "el-autocomplete",
+    "emKey": "elAutocomplete",
+    "libraryName": "el-autocomplete",
+    "interactiveOverlay": true,
+    "attributes": {
+      "placeholder": "请输入内容",
+      "fetch-suggestions": null,
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "级联选择器",
+    "canvasComponent": "el-cascader",
+    "vueComponent": "el-cascader",
+    "panelComponent": "el-cascader",
+    "emKey": "elCascader",
+    "libraryName": "el-cascader",
+    "interactiveOverlay": true,
+    "attributes": {
+      "options": [],
+      "placeholder": "请选择",
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "多选框组",
+    "canvasComponent": "el-checkbox-group",
+    "vueComponent": "el-checkbox-group",
+    "panelComponent": "el-checkbox-group",
+    "emKey": "elCheckboxGroup",
+    "libraryName": "el-checkbox-group",
+    "attributes": {
+      "modelValue": null,
+      "size": "default"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [],
+        "designStyle": {
+          "min-height": "50px"
+        },
+        "canDrag": [
+          "elCheckbox"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "多选框",
+    "canvasComponent": "el-checkbox",
+    "vueComponent": "el-checkbox",
+    "panelComponent": "el-checkbox",
+    "emKey": "elCheckbox",
+    "libraryName": "el-checkbox",
+    "attributes": {
+      "label": "备选项"
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "颜色面板",
+    "canvasComponent": "el-color-picker-panel",
+    "vueComponent": "el-color-picker-panel",
+    "panelComponent": "el-color-picker-panel",
+    "emKey": "elColorPickerPanel",
+    "libraryName": "el-color-picker-panel",
+    "interactiveOverlay": true,
+    "attributes": {
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "颜色选择器",
+    "canvasComponent": "el-color-picker",
+    "vueComponent": "el-color-picker",
+    "panelComponent": "el-color-picker",
+    "emKey": "elColorPicker",
+    "libraryName": "el-color-picker",
+    "interactiveOverlay": true,
+    "attributes": {
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "日期面板",
+    "canvasComponent": "el-date-picker-panel",
+    "vueComponent": "el-date-picker-panel",
+    "panelComponent": "el-date-picker-panel",
+    "emKey": "elDatePickerPanel",
+    "libraryName": "el-date-picker-panel",
+    "interactiveOverlay": true,
+    "attributes": {
+      "type": "date",
+      "modelValue": null
+    },
+    "slots": []
+  },
+ 
+  {
+    "emTitle": "日期时间",
+    "canvasComponent": "el-date-picker",
+    "vueComponent": "el-date-picker",
+    "panelComponent": "el-date-picker",
+    "emKey": "elDateTimePicker",
+    "libraryName": "el-date-picker",
+    "interactiveOverlay": true,
+    "attributes": {
+      "type": "datetime",
+      "placeholder": "选择日期时间",
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "表单",
+    "canvasComponent": "el-form",
+    "vueComponent": "el-form",
+    "panelComponent": "el-form",
+    "emKey": "elForm",
+    "libraryName": "el-form",
+    "attributes": {
+      "model": null,
+      "rules": {}
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "300px"
+        },
+        "children": []
+      }
+    ],
+    "events": {}
+  },
+  {
+    "emTitle": "表单项",
+    "canvasComponent": "el-form-item",
+    "vueComponent": "el-form-item",
+    "panelComponent": "el-form-item",
+    "emKey": "elFormItem",
+    "libraryName": "el-form-item",
+    "attributes": {
+      "label": "标签"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "输入框",
+    "canvasComponent": "el-input",
+    "vueComponent": "el-input",
+    "panelComponent": "el-input",
+    "emKey": "elInput",
+    "libraryName": "el-input",
+    "attributes": {
+      "clearable": true,
+      "modelValue": null
+    },
+    "slots": [],
+    "events": {}
+  },
+  {
+    "emTitle": "计数器",
+    "canvasComponent": "el-input-number",
+    "vueComponent": "el-input-number",
+    "panelComponent": "el-input-number",
+    "emKey": "elInputNumber",
+    "libraryName": "el-input-number",
+    "attributes": {
+      "modelValue": null,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "标签输入",
+    "canvasComponent": "el-input-tag",
+    "vueComponent": "el-input-tag",
+    "panelComponent": "el-input-tag",
+    "emKey": "elInputTag",
+    "libraryName": "el-input-tag",
+    "attributes": {
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "提及",
+    "canvasComponent": "el-mention",
+    "vueComponent": "el-mention",
+    "panelComponent": "el-mention",
+    "emKey": "elMention",
+    "libraryName": "el-mention",
+    "interactiveOverlay": true,
+    "attributes": {
+      "modelValue": null,
+      "options": [
+        {
+          "label": "user1",
+          "value": "user1"
+        },
+        {
+          "label": "user2",
+          "value": "user2"
+        }
+      ]
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "单选框组",
+    "canvasComponent": "el-radio-group",
+    "vueComponent": "el-radio-group",
+    "panelComponent": "el-radio-group",
+    "emKey": "elRadioGroup",
+    "libraryName": "el-radio-group",
+    "attributes": {
+      "modelValue": null,
+      "size": "default"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": [],
+         "designStyle": {
+          "min-height": "30px",
+          "min-width": "200px"
+        },
+        "canDrag": [
+          "elRadio"
+        ]
+      }
+    ]
+  },
+  {
+    "emTitle": "单选框",
+    "canvasComponent": "el-radio",
+    "vueComponent": "el-radio",
+    "panelComponent": "el-radio",
+    "emKey": "elRadio",
+    "libraryName": "el-radio",
+    "attributes": {
+      "label": "备选项"
+    },
+    "slots": [
+     
+    ]
+  },
+  {
+    "emTitle": "评分",
+    "canvasComponent": "el-rate",
+    "vueComponent": "el-rate",
+    "panelComponent": "el-rate",
+    "emKey": "elRate",
+    "libraryName": "el-rate",
+    "attributes": {
+      "modelValue": null,
+      "colors": [
+        "#99A9BF",
+        "#F7BA2A",
+        "#FF9900"
+      ]
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "选择",
+    "canvasComponent": "el-select",
+    "vueComponent": "el-select",
+    "panelComponent": "el-select",
+    "emKey": "elSelect",
+    "libraryName": "el-select",
+    "interactiveOverlay": true,
+    "attributes": {
+      "clearable": true,
+      "placeholder": "请选择"
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "虚拟选择",
+    "canvasComponent": "el-select-v2",
+    "vueComponent": "el-select-v2",
+    "panelComponent": "el-select-v2",
+    "emKey": "elSelectV2",
+    "libraryName": "el-select-v2",
+    "interactiveOverlay": true,
+    "attributes": {
+      "options": [
+        
+      ],
+      "placeholder": "请选择",
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "滑块",
+    "canvasComponent": "el-slider",
+    "vueComponent": "el-slider",
+    "panelComponent": "el-slider",
+    "emKey": "elSlider",
+    "libraryName": "el-slider",
+    "attributes": {
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "开关",
+    "canvasComponent": "el-switch",
+    "vueComponent": "el-switch",
+    "panelComponent": "el-switch",
+    "emKey": "elSwitch",
+    "libraryName": "el-switch",
+    "attributes": {
+      "modelValue": null,
+      "activeColor": "#13ce66",
+      "inactiveColor": "#ff4949"
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "时间选择器",
+    "canvasComponent": "el-time-picker",
+    "vueComponent": "el-time-picker",
+    "panelComponent": "el-time-picker",
+    "emKey": "elTimePicker",
+    "libraryName": "el-time-picker",
+    "interactiveOverlay": true,
+    "attributes": {
+      "placeholder": "任意时间",
+      "clearable": true,
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "时间选择",
+    "canvasComponent": "el-time-select",
+    "vueComponent": "el-time-select",
+    "panelComponent": "el-time-select",
+    "emKey": "elTimeSelect",
+    "libraryName": "el-time-select",
+    "interactiveOverlay": true,
+    "attributes": {
+      "placeholder": "选择时间",
+      "start": "08:30",
+      "step": "00:15",
+      "end": "18:30",
+      "modelValue": null
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "穿梭框",
+    "canvasComponent": "el-transfer",
+    "vueComponent": "el-transfer",
+    "panelComponent": "el-transfer",
+    "emKey": "elTransfer",
+    "libraryName": "el-transfer",
+    "attributes": {
+      "modelValue": null,
+      "data": [
+      ]
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "树形选择",
+    "canvasComponent": "el-tree-select",
+    "vueComponent": "el-tree-select",
+    "panelComponent": "el-tree-select",
+    "emKey": "elTreeSelect",
+    "libraryName": "el-tree-select",
+    "interactiveOverlay": true,
+    "attributes": {
+      "modelValue": null,
+      "data": [
+        {
+          "value": "1",
+          "label": "Level one 1",
+          "children": [
+            {
+              "value": "1-1",
+              "label": "Level two 1-1"
+            }
+          ]
+        }
+      ],
+      "placeholder": "请选择"
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "上传",
+    "canvasComponent": "el-upload",
+    "vueComponent": "el-upload",
+    "panelComponent": "el-upload",
+    "emKey": "elUpload",
+    "libraryName": "el-upload",
+    "attributes": {
+      "fileList": [
+      ]
+    },
+    "slots": [
+      
+      {
+        "name": "trigger",
+        "title": "触发插槽",
+        "children": [
+          {
+            "emTitle": "按钮",
+            "canvasComponent": "el-button",
+            "vueComponent": "el-button",
+            "panelComponent": "el-button",
+            "emKey": "elButton",
+            "libraryName": "el-button",
+            "attributes": {
+              "type": "primary",
+              "size": "small"
+            },
+            "slots": [
+              {
+                "name": "default",
+                "title": "默认插槽",
+                "children": []
+              }
+            ],
+            "important": {
+              "text": "选取文件"
+            }
+          }
+        ]
+      }
+
+    ]
+  }
+]

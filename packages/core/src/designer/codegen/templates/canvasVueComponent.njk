@@ -1,0 +1,36 @@
+{% import "componentDomMacros.njk" as dom %}
+<template>
+  <div class="dynamic-generated-component">
+    {% for component in pageJsonConfig %}
+      {{ dom.getComponentDom(component) }}
+    {% endfor %}
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'DynamicComponent',
+  props: {
+  },
+  data() {
+    return {{ (script.data if script.data else {}) | toJson }}
+  },
+  methods: {
+    {% for methodName, methodObj in script.methods %}
+    {{ methodObj.functionName }}({{ methodObj.params | join(', ') }}) {
+      {{ methodObj.content | safe }}
+    },
+    {% endfor %}
+  }
+}
+</script>
+
+<style scoped>
+{% for comp in styleComponents %}
+.{{ comp.styles.className }} {
+  {% for key, val in comp.styles.properties %}
+  {{ key }}: {{ val }};
+  {% endfor %}
+}
+{% endfor %}
+</style>

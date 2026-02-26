@@ -1,0 +1,583 @@
+[
+  {
+    "emTitle": "头像",
+    "canvasComponent": "el-avatar",
+    "vueComponent": "el-avatar",
+    "panelComponent": "el-avatar",
+    "emKey": "elAvatar",
+    "libraryName": "el-avatar",
+    "attributes": {
+      "size": "default",
+      "shape": "circle",
+      "src": "https://cube.elemecdn.com/3/7c/3ea6beec64369c2642b92c6726f1epng.png"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "徽章",
+    "canvasComponent": "el-badge",
+    "vueComponent": "el-badge",
+    "panelComponent": "el-badge",
+    "emKey": "elBadge",
+    "libraryName": "el-badge",
+    "attributes": {
+      "value": 12,
+      "max": 99
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "日历",
+    "canvasComponent": "el-calendar",
+    "vueComponent": "el-calendar",
+    "panelComponent": "el-calendar",
+    "emKey": "elCalendar",
+    "libraryName": "el-calendar",
+    "attributes": {
+      "modelValue": null
+    },
+    "slots": [
+     
+    ]
+  },
+  {
+    "emTitle": "卡片",
+    "canvasComponent": "el-card",
+    "vueComponent": "el-card",
+    "panelComponent": "el-card",
+    "emKey": "elCard",
+    "libraryName": "el-card",
+    "attributes": {
+      "header": "卡片标题",
+      "shadow": "always"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "走马灯",
+    "canvasComponent": "EmPageElCarousel",
+    "vueComponent": "el-carousel",
+    "panelComponent": "el-carousel",
+    "emKey": "elCarousel",
+    "libraryName": "el-carousel",
+    "attributes": {
+      "height": "150px",
+      "trigger": "hover",
+      "indicator-position": "",
+      "arrow": "hover",
+      "loop": true,
+      "direction": "horizontal"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "canDrag": [
+          "elCarouselItem"
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "走马灯项",
+    "canvasComponent": "EmPageElCarouselItem",
+    "vueComponent": "el-carousel-item",
+    "panelComponent": "el-carousel-item",
+    "emKey": "elCarouselItem",
+    "libraryName": "el-carousel-item",
+    "parentLimit": [
+      "el-carousel"
+    ],
+    "attributes": {
+      "label": "项1"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "折叠面板",
+    "canvasComponent": "el-collapse",
+    "vueComponent": "el-collapse",
+    "panelComponent": "el-collapse",
+    "emKey": "elCollapse",
+    "libraryName": "el-collapse",
+    "attributes": {
+      "modelValue": [],
+      "accordion": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "canDrag": [
+          "elCollapseItem"
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "折叠面板项",
+    "canvasComponent": "el-collapse-item",
+    "vueComponent": "el-collapse-item",
+    "panelComponent": "el-collapse-item",
+    "emKey": "elCollapseItem",
+    "libraryName": "el-collapse-item",
+    "parentLimit": [
+      "el-collapse"
+    ],
+    "attributes": {
+      "title": "标题1",
+      "name": "1"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "描述列表",
+    "canvasComponent": "EmPageElDescriptions",
+    "vueComponent": "el-descriptions",
+    "panelComponent": "el-descriptions",
+    "emKey": "elDescriptions",
+    "libraryName": "el-descriptions",
+    "attributes": {
+      "title": "描述列表"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "canDrag": [
+          "elDescriptionsItem"
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "描述列表项",
+    "canvasComponent": "EmPageElDescriptionsItem",
+    "vueComponent": "el-descriptions-item",
+    "panelComponent": "el-descriptions-item",
+    "emKey": "elDescriptionsItem",
+    "libraryName": "el-descriptions-item",
+    "parentLimit": [
+      "el-descriptions"
+    ],
+    "attributes": {
+      "label": "标签"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+     
+    ]
+  },
+  {
+    "emTitle": "空状态",
+    "canvasComponent": "el-empty",
+    "vueComponent": "el-empty",
+    "panelComponent": "el-empty",
+    "emKey": "elEmpty",
+    "libraryName": "el-empty",
+    "attributes": {
+      "description": "暂无数据"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "底部插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "图片",
+    "canvasComponent": "el-image",
+    "vueComponent": "el-image",
+    "panelComponent": "el-image",
+    "emKey": "elImage",
+    "libraryName": "el-image",
+    "attributes": {
+      "src": "https://fuss10.elemecdn.com/e/5d/4a731a90594a4af544c0c25941171jpeg.jpeg",
+      "fit": "cover"
+    },
+    "slots": [
+      {
+        "name": "placeholder",
+        "title": "加载中占位",
+        "children": []
+      },
+      {
+        "name": "error",
+        "title": "加载失败占位",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "分页",
+    "canvasComponent": "el-pagination",
+    "vueComponent": "el-pagination",
+    "panelComponent": "el-pagination",
+    "emKey": "elPagination",
+    "libraryName": "el-pagination",
+    "attributes": {
+      "layout": "prev, pager, next",
+      "total": 50,
+      "default-page-size": 10
+    },
+    "slots": [],
+    "events": {}
+  },
+  {
+    "emTitle": "进度条",
+    "canvasComponent": "el-progress",
+    "vueComponent": "el-progress",
+    "panelComponent": "el-progress",
+    "emKey": "elProgress",
+    "libraryName": "el-progress",
+    "attributes": {
+      "percentage": 50,
+      "type": "line",
+      "stroke-width": 6,
+      "status": ""
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "结果",
+    "canvasComponent": "el-result",
+    "vueComponent": "el-result",
+    "panelComponent": "el-result",
+    "emKey": "elResult",
+    "libraryName": "el-result",
+    "attributes": {
+      "icon": "success",
+      "title": "成功提示",
+      "sub-title": "请根据提示进行操作"
+    },
+    "slots": [
+      {
+        "name": "extra",
+        "title": "操作区",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "骨架屏",
+    "canvasComponent": "el-skeleton",
+    "vueComponent": "el-skeleton",
+    "panelComponent": "el-skeleton",
+    "emKey": "elSkeleton",
+    "libraryName": "el-skeleton",
+    "attributes": {
+      "rows": 3,
+      "animated": true
+    },
+    "slots": [
+      {
+        "name": "template",
+        "title": "自定义骨架",
+        "children": []
+      },
+      {
+        "name": "default",
+        "title": "真实内容",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "骨架屏项",
+    "canvasComponent": "el-skeleton-item",
+    "vueComponent": "el-skeleton-item",
+    "panelComponent": "el-skeleton-item",
+    "emKey": "elSkeletonItem",
+    "libraryName": "el-skeleton-item",
+    "parentLimit": [
+      "el-skeleton"
+    ],
+    "attributes": {
+      "variant": "text"
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "表格",
+    "canvasComponent": "EmPageElTable",
+    "vueComponent": "el-table",
+    "panelComponent": "el-table",
+    "emKey": "elTable",
+    "libraryName": "el-table",
+    "attributes": {},
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "canDrag": [
+          "elTableColumn"
+        ],
+        "children": []
+      }
+    ],
+    "events": {}
+  },
+  {
+    "emTitle": "表格列",
+    "canvasComponent": "EmPageElTableColumn",
+    "vueComponent": "el-table-column",
+    "panelComponent": "el-table-column",
+    "emKey": "elTableColumn",
+    "libraryName": "el-table-column",
+    "attributes": {
+      "label": "列标题"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "hasSlotProps": true,
+        "params": [
+          {
+            "key": "slotProps",
+            "label": "插槽参数",
+            "type": "object",
+            "children": [
+              {
+                "key": "row",
+                "label": "行数据",
+                "type": "object",
+                "ref": {
+                  "component": "el-table",
+                  "attribute": "data",
+                  "handle": "array-item"
+                }
+              },
+              {
+                "key": "$index",
+                "label": "索引",
+                "type": "number"
+              }
+            ]
+          }
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "虚拟化表格",
+    "canvasComponent": "el-table-v2",
+    "vueComponent": "el-table-v2",
+    "panelComponent": "el-table-v2",
+    "emKey": "elTableV2",
+    "libraryName": "el-table-v2",
+    "attributes": {
+      "columns": [
+        { "key": "col1", "dataKey": "col1", "title": "Column 1", "width": 150 },
+        { "key": "col2", "dataKey": "col2", "title": "Column 2", "width": 150 },
+        { "key": "col3", "dataKey": "col3", "title": "Column 3", "width": 150 }
+      ],
+      "data": [
+        { "id": 1, "col1": "Row 1 Col 1", "col2": "Row 1 Col 2", "col3": "Row 1 Col 3" },
+        { "id": 2, "col1": "Row 2 Col 1", "col2": "Row 2 Col 2", "col3": "Row 2 Col 3" },
+        { "id": 3, "col1": "Row 3 Col 1", "col2": "Row 3 Col 2", "col3": "Row 3 Col 3" }
+      ],
+      "width": 600,
+      "height": 400,
+      "header-height": 50,
+      "row-height": 50
+    },
+    "slots": [],
+    "events": {
+      "column-sort": { "description": "列排序事件" },
+      "row-expand": { "description": "行展开事件" },
+      "scroll": { "description": "滚动事件" }
+    }
+  },
+  {
+    "emTitle": "标签",
+    "canvasComponent": "el-tag",
+    "vueComponent": "el-tag",
+    "panelComponent": "el-tag",
+    "emKey": "elTag",
+    "libraryName": "el-tag",
+    "attributes": {
+      "type": "primary",
+      "closable": false,
+      "effect": "light",
+      "size": "default",
+      "round": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ],
+    "events": {
+      "close": {
+        "description": "点击关闭按钮时触发"
+      },
+      "click": {
+        "description": "点击标签时触发"
+      }
+    }
+   
+  },
+  {
+    "emTitle": "时间线",
+    "canvasComponent": "EmPageElTimeline",
+    "vueComponent": "el-timeline",
+    "panelComponent": "el-timeline",
+    "emKey": "elTimeline",
+    "libraryName": "el-timeline",
+    "attributes": {
+      "reverse": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "100px",
+          "padding": "20px"
+        },
+        "canDrag": [
+          "elTimelineItem"
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "时间线项",
+    "canvasComponent": "EmPageElTimelineItem",
+    "vueComponent": "el-timeline-item",
+    "panelComponent": "el-timeline-item",
+    "emKey": "elTimelineItem",
+    "libraryName": "el-timeline-item",
+    "attributes": {
+      "timestamp": "2023-01-01",
+      "placement": "top",
+      "type": "primary",
+      "hollow": false
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "designStyle": {
+          "min-height": "20px"
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "树形控件",
+    "canvasComponent": "el-tree",
+    "vueComponent": "el-tree",
+    "panelComponent": "el-tree",
+    "emKey": "elTree",
+    "libraryName": "el-tree",
+    "attributes": {
+      "data": [
+        {
+          "label": "Level one 1",
+          "children": [
+            {
+              "label": "Level two 1-1",
+              "children": [
+                {
+                  "label": "Level three 1-1-1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "show-checkbox": false
+    },
+    "slots": []
+  },
+  {
+    "emTitle": "统计数值",
+    "canvasComponent": "el-statistic",
+    "vueComponent": "el-statistic",
+    "panelComponent": "el-statistic",
+    "emKey": "elStatistic",
+    "libraryName": "el-statistic",
+    "attributes": {
+      "title": "Daily active users",
+      "value": 268500,
+      "precision": 2,
+      "group-separator": ","
+    },
+    "slots": [
+     
+     
+    ]
+  },
+  {
+    "emTitle": "分段控制器",
+    "canvasComponent": "el-segmented",
+    "vueComponent": "el-segmented",
+    "panelComponent": "el-segmented",
+    "emKey": "elSegmented",
+    "libraryName": "el-segmented",
+    "attributes": {
+      "modelValue": null,
+      "options": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "size": "default",
+      "block": false,
+      "disabled": false
+    },
+    "slots": [
+    
+    ]
+  }
+]

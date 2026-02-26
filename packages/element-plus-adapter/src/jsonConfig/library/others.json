@@ -1,0 +1,49 @@
+[
+  {
+    "emTitle": "分割线",
+    "canvasComponent": "el-divider",
+    "vueComponent": "el-divider",
+    "panelComponent": "el-divider",
+    "emKey": "elSplitter",
+    "libraryName": "el-divider",
+    "attributes": {
+      "direction": "horizontal",
+      "content-position": "center"
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "默认插槽",
+        "children": []
+      }
+    ]
+  },
+  {
+    "emTitle": "水印",
+    "canvasComponent": "el-watermark",
+    "vueComponent": "el-watermark",
+    "panelComponent": "el-watermark",
+    "emKey": "elWatermark",
+    "libraryName": "el-watermark",
+    "attributes": {
+      "content": "Element Plus",
+      "font": {
+        "fontSize": 16,
+        "color": "rgba(0, 0, 0, 0.15)"
+      },
+      "zIndex": 9,
+      "rotate": -22,
+      "gap": [
+        100,
+        100
+      ]
+    },
+    "slots": [
+      {
+        "name": "default",
+        "title": "内容",
+        "children": []
+      }
+    ]
+  }
+]
