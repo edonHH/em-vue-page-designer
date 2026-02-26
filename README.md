@@ -1,3 +1,8 @@
+
+## 其他语言版本
+
+- [English](README.en.md)
+
 # em-vue-page-designer
 
 一个基于 Vue 3 的可视化页面设计器，支持拖拽式页面搭建，生成标准 Vue 单文件组件代码。
@@ -66,5 +71,14 @@ const propertyPanelComponentMap = {}
 ## 界面预览
 
 ![设计器界面](packages/docs/img/image.png)
+
+## 贡献指南
+
+1. Fork 本仓库
+2. 创建 Feat_xxx 分支
+3. 提交代码
+4. 创建 Pull Request
+
+
 
 

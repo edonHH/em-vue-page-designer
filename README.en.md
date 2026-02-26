@@ -1,40 +1,81 @@
 # em-vue-page-designer
 
-#### Description
-一个基于 Vue 3 的可视化页面设计器，支持拖拽式页面搭建，生成标准 Vue 单文件组件代码。
-1.支持基于任意开源组件库生成标准 Vue 单文件，完全解除组件库依赖限制
-2.生成的代码格式与手写代码完全一致，可被各类 AI 编程工具直接识别和修改
-3.无需掌握额外的语法规则，只需了解基本的集成方法即可上手使用
-4.适用于产品设计、表单设计、基础 Vue 组件开发等多种场景
+A visual page designer based on Vue 3, supporting drag-and-drop page building and generating standard Vue single-file component code.
 
-#### Software Architecture
-Software architecture description
+## Features
 
-#### Installation
+- 🎯 **Component Library Unbound** - Supports generating standard Vue single files based on any open-source component library, completely removing component library dependency restrictions
+- 🤖 **AI-Friendly Design** - The generated code format is identical to hand-written code, which can be directly recognized and modified by various AI programming tools
+- 📚 **Zero Learning Cost** - No need to master additional syntax rules, just understand the basic integration methods to get started
+- 🌟 **Wide Application Scenarios** - Suitable for product design, form design, basic Vue component development, and various other scenarios
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## Environment Requirements
 
-#### Instructions
+- Node.js >= 18.0.0
+- Vue >= 3.4.0
+- Element Plus >= 2.9.0
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## Get Source Code and Run Locally
 
-#### Contribution
+1. Pull the repository source code (e.g., via Git).
+2. Install dependencies in the repository root directory:
 
-1.  Fork the repository
-2.  Create Feat_xxx branch
-3.  Commit your code
-4.  Create Pull Request
+```bash
+npm install
+```
+
+3. Run the example Playground:
+
+```bash
+npm run play
+```
+
+4. Start the documentation site (optional):
+
+```bash
+npm run docs:dev
+```
+
+## Simple Example
+
+```vue
+<template>
+  <div class="designer-container">
+    <EmPageDesigner 
+      :pageJsonConfig="pageJsonConfig" 
+      :sidebarConfig="sidebarConfig"
+      :componentAttributeConfig="componentAttributeConfig" 
+      :canvasComponentMap="canvasComponentMap" 
+      :propertyPanelComponentMap="propertyPanelComponentMap"
+    />
+  </div>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+import { EmPageDesigner } from 'em-vue-page-designer'
+const pageJsonConfig = ref({ template: [], script: {}, style: {} })
+const sidebarConfig = ref([])
+const componentAttributeConfig = ref({})
+const canvasComponentMap = {}
+const propertyPanelComponentMap = {}
+</script>
+
+```
+
+## Interface Preview
+
+![Designer Interface](packages/docs/img/image.png)
+
+## Contribution Guide
+
+1. Fork the repository
+2. Create Feat_xxx branch
+3. Commit your code
+4. Create Pull Request
+
+## Other Language Versions
+
+- [中文](README.md)
 
 
-#### Gitee Feature
-
-1.  You can use Readme\_XXX.md to support different languages, such as Readme\_en.md, Readme\_zh.md
-2.  Gitee blog [blog.gitee.com](https://blog.gitee.com)
-3.  Explore open source project [https://gitee.com/explore](https://gitee.com/explore)
-4.  The most valuable open source project [GVP](https://gitee.com/gvp)
-5.  The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
-6.  The most popular members  [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
